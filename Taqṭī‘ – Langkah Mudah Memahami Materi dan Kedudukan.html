@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taqṭī‘ – Langkah Mudah Memahami Materi dan Kedudukan</title>
+<meta name="claude:search" content="Halaman belajar nahwu interaktif untuk taqṭī‘ kitab Fatḥul Qarīb: materi kedudukan lafaz dengan rumus berwarna dan contoh Arab yang bisa diketuk. Tab Kitab punya mode Baca, Belajar, dan Tebak (kuis i‘rab dengan skor) serta papan skor Top 10 bersama. Mirip buku ajar digital atau kuis i‘rab.">
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f4ee; --ink:#1f2937; --card:#ffffff; --line:#e5e7eb;
+  --f-bg:#dbeafe; --f-bd:#3b82f6; --f-tx:#1e3a8a;
+  --i-bg:#dcfce7; --i-bd:#22c55e; --i-tx:#14532d;
+  --j-bg:#ffedd5; --j-bd:#f97316; --j-tx:#7c2d12;
+  --h-bg:#f3e8ff; --h-bd:#a855f7; --h-tx:#581c87;
+  --n-bg:#f1f5f9; --n-bd:#94a3b8; --n-tx:#334155;
+  --t-bg:#fef08a; --t-bd:#eab308; --t-tx:#713f12;
+}
+*{box-sizing:border-box}
+.page{display:none}
+.page.active{display:block}
+nav a.act{background:#0f766e;color:#fff}
+.pager{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;align-items:center;padding:10px 12px;background:#fff;border-top:1px solid #e5e7eb;box-shadow:0 -4px 14px #0002}
+.pager button{border:0;border-radius:14px;padding:12px 16px;font:800 1rem "Nunito",sans-serif;background:#0f766e;color:#fff;cursor:pointer;white-space:nowrap}
+.pager button:disabled{opacity:.3;cursor:default}
+.pager .mid{flex:1;text-align:center;line-height:1.25;font-size:.82rem;color:#475569;min-width:0}
+.pager .mid b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:1rem;color:#0f172a}
+@media print{.page{display:block!important}.pager{display:none}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito","Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.55}
+.ar{font-family:"Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic",serif;font-size:1.25em;line-height:1.7}
+header.top{background:linear-gradient(135deg,#0f766e,#1d4ed8);color:#fff;padding:28px 18px 22px;text-align:center}
+header.top h1{margin:0 0 4px;font-size:1.7rem;font-weight:800}
+header.top p{margin:0;opacity:.92}
+header.top .ar{font-size:1.6em}
+nav{position:sticky;top:0;z-index:20;background:#fffffff2;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 12px;scrollbar-width:thin}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--ink);background:#eef2f7;border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:700;white-space:nowrap}
+nav a:hover{background:#dbeafe}
+main{max-width:900px;margin:0 auto;padding:18px 14px 90px}
+.legend{background:var(--card);border:2px dashed #cbd5e1;border-radius:18px;padding:16px;margin:16px 0 8px}
+.legend h3{margin:0 0 10px;font-size:1.05rem}
+.legend .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.legend p{margin:12px 0 0;font-size:.95rem}
+.chip{display:inline-block;border:2px solid;border-radius:12px;padding:4px 12px;font-weight:700;font-size:.95rem;line-height:1.5}
+.chip.f{background:var(--f-bg);border-color:var(--f-bd);color:var(--f-tx)}
+.chip.i{background:var(--i-bg);border-color:var(--i-bd);color:var(--i-tx)}
+.chip.j{background:var(--j-bg);border-color:var(--j-bd);color:var(--j-tx)}
+.chip.h{background:var(--h-bg);border-color:var(--h-bd);color:var(--h-tx)}
+.chip.n{background:var(--n-bg);border-color:var(--n-bd);color:var(--n-tx)}
+.chip.t{background:var(--t-bg);border-color:var(--t-bd);color:var(--t-tx)}
+.chip .ar{font-size:1.2em}
+mark{background:none;color:inherit;text-decoration:none}
+.seg{border-radius:2px;border-bottom:3px solid transparent}
+.stage{font-size:1.35rem;font-weight:800;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+.stage span.b{background:#0f766e;color:#fff;border-radius:10px;padding:2px 12px}
+.steps{display:grid;gap:12px}
+.step{background:var(--card);border-radius:18px;padding:14px 16px;border-left:8px solid #0f766e;box-shadow:0 2px 6px #0001}
+.step h3{margin:0 0 6px;font-size:1.05rem}
+.step ul{margin:6px 0 0;padding-left:22px}
+.pitch{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.pitch div{border-radius:12px;padding:8px 14px;font-weight:800}
+.pitch .hi{background:#fee2e2;color:#991b1b}
+.pitch .lo{background:#dbeafe;color:#1e3a8a}
+.sym{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:42px;border-radius:10px;background:#fef9c3;border:2px solid #eab308;font-size:1.4rem;font-weight:800;margin-right:8px}
+.dbl{text-decoration:underline;text-decoration-style:double;text-decoration-thickness:3px;text-underline-offset:5px}
+h2.group{font-size:1.5rem;margin:44px 0 6px;padding:12px 16px;background:#0f172a;color:#fff;border-radius:16px}
+section.sec{background:var(--card);border-radius:22px;margin:18px 0;box-shadow:0 3px 10px #0001;overflow:hidden;border-top:8px solid var(--c)}
+.shead{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:16px 18px 6px}
+.sno{background:var(--c);color:#fff;border-radius:12px;padding:2px 12px;font-weight:800}
+.shead h2{margin:0;font-size:1.35rem;flex:1 1 200px}
+.pg{font-size:.8rem;background:#f1f5f9;border-radius:999px;padding:3px 10px;font-weight:700;color:#475569}
+.intro{margin:0;padding:4px 18px 8px;color:#374151}
+.rules{padding:8px 14px 16px;display:grid;gap:12px}
+.rule{display:grid;grid-template-columns:38px 1fr;gap:10px;background:#fafafa;border:1px solid var(--line);border-radius:16px;padding:12px}
+.num{width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.formula{font-weight:700;font-size:1.05rem;line-height:1.7}
+.plus{color:#64748b;font-weight:800;margin:0 6px}
+.arrow{color:#dc2626;font-weight:800;margin:0 6px}
+.res{font-weight:700;color:#7f1d1d}
+.tag{background:#0f172a;color:#fff;border-radius:8px;padding:2px 10px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+.note{margin:8px 0 0;background:#fffbeb;border-left:5px solid #f59e0b;border-radius:8px;padding:6px 12px;font-size:.95rem}
+.words{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.word{background:#fff;border:2px solid #cbd5e1;border-radius:12px;padding:0 14px;font-size:1.5rem}
+.exs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.exs .lbl{font-weight:800;font-size:.85rem;color:#64748b}
+.ex{direction:rtl;background:#fff;border:2px solid #e2e8f0;border-radius:14px;padding:2px 16px;font-family:"Amiri","Scheherazade New","Noto Naskh Arabic",serif;font-size:1.75rem;line-height:1.9}
+.bad .ex{border-color:#f87171;background:#fef2f2}
+.badlbl{display:block;margin-top:12px;font-weight:800;color:#b91c1c}
+.trik{display:grid;gap:10px;padding:4px 14px 8px}
+.trik div{background:#ecfeff;border:2px solid #22d3ee;border-radius:14px;padding:8px 14px;font-weight:700}
+.trik b{color:#0e7490}
+.foot{margin:0;padding:0 18px 14px;font-size:.85rem;color:#475569}
+table{width:calc(100% - 28px);margin:6px 14px 16px;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+th,td{border:2px solid #e2e8f0;padding:8px 10px;text-align:center;vertical-align:middle}
+th{background:#0f172a;color:#fff}
+td.ar{font-size:1.5rem}
+button.mode{position:fixed;right:14px;bottom:14px;z-index:30;border:0;border-radius:999px;padding:12px 18px;font:800 .95rem "Nunito",sans-serif;background:#0f766e;color:#fff;box-shadow:0 4px 14px #0004;cursor:pointer}
+/* ===== Contoh: ketuk untuk melihat kedudukan ===== */
+.exwrap{display:inline-block;max-width:100%;cursor:pointer;vertical-align:top}
+.exwrap .ex:hover{border-color:#94a3b8}
+.key{display:none;margin-top:6px;padding:8px 12px;background:#fff;border:2px dashed #cbd5e1;border-radius:12px;font-size:.95rem;direction:ltr;text-align:left}
+.exwrap.show .key{display:block}
+.kr{margin:4px 0}
+.kc{display:inline-block;border-radius:8px;padding:0 10px;font-weight:700;border:2px solid}
+.kc .ar{font-size:1.1em}
+.kc.k0{background:#dbeafe;border-color:#3b82f6;color:#1e3a8a}
+.kc.k1{background:#ffedd5;border-color:#f97316;color:#7c2d12}
+.kc.k2{background:#dcfce7;border-color:#22c55e;color:#14532d}
+.kc.kt{background:#fef08a;border-color:#eab308;color:#713f12}
+.exwrap.show .seg.k0{background:#dbeafe;border-bottom-color:#3b82f6}
+.exwrap.show .seg.k1{background:#ffedd5;border-bottom-color:#f97316}
+.exwrap.show .seg.k2{background:#dcfce7;border-bottom-color:#22c55e}
+.exwrap.show mark{background:#fde047;text-decoration:underline;text-decoration-color:#dc2626;text-decoration-thickness:2px;text-underline-offset:7px;border-radius:3px}
+footer{text-align:center;color:#64748b;font-size:.85rem;padding:20px}
+@media (max-width:520px){body{font-size:17px}.ex{font-size:1.55rem}.rule{grid-template-columns:30px 1fr;padding:10px}.num{width:28px;height:28px;font-size:.85rem}}
+@media print{nav,button.mode,.tip{display:none}body{background:#fff}section.sec{box-shadow:none;break-inside:avoid}}
+/* ===== Tata letak lebih luas & nyaman dibaca ===== */
+body{font-size:19px;line-height:1.7}
+nav a{font-size:.95rem;padding:8px 16px}
+main{max-width:1080px;padding:24px 22px 120px}
+.legend{padding:22px 26px}
+.legend p{font-size:1.05rem}
+.step{padding:18px 24px}
+.step h3{font-size:1.15rem}
+section.sec{border-radius:24px;margin:8px 0 20px}
+.shead{padding:24px 28px 10px;gap:12px}
+.shead h2{font-size:1.65rem}
+.intro{padding:6px 28px 12px;font-size:1.08rem;line-height:1.75}
+.trik{padding:6px 24px 12px;gap:12px}
+.trik div{padding:12px 18px;font-size:1.05rem}
+.rules{padding:10px 22px 28px;gap:18px}
+.rule{grid-template-columns:46px 1fr;gap:18px;padding:22px 24px;background:#fff;border:1px solid #e2e8f0;border-radius:18px;box-shadow:0 1px 4px #0000000f}
+.num{width:38px;height:38px;font-size:1rem}
+.formula{background:#f8fafc;border-radius:12px;padding:12px 18px;font-size:1.2rem;line-height:1.8;font-weight:700;color:#0f172a}
+.plus{margin:0 12px;font-size:1.3rem}
+.arrow{margin:0 12px}
+.res{font-size:1.12rem}
+.note{margin-top:14px;padding:12px 18px;font-size:1.05rem;line-height:1.75}
+.words{gap:12px;margin-top:14px}
+.word{padding:2px 18px;font-size:1.7rem}
+.exs{margin-top:18px;gap:14px}
+.ex{font-size:2.05rem;padding:6px 24px;line-height:2.05}
+.key{font-size:1.08rem;padding:14px 18px;line-height:1.8}
+.kr{margin:8px 0}
+.kc{padding:2px 14px}
+.badlbl{margin-top:20px;font-size:1.05rem}
+.foot{padding:0 28px 20px;font-size:.95rem}
+table{width:calc(100% - 44px);margin:8px 22px 22px}
+th,td{padding:12px 14px}
+.pager{padding:12px 22px}
+.pager button{padding:14px 24px}
+@media (max-width:600px){
+  body{font-size:17px}
+  main{padding:14px 10px 120px}
+  .legend{padding:16px}
+  .shead{padding:18px 16px 6px}
+  .shead h2{font-size:1.35rem}
+  .intro{padding:4px 16px 10px}
+  .rules{padding:8px 10px 20px;gap:14px}
+  .rule{display:block;padding:16px 14px}
+  .num{margin-bottom:10px;width:32px;height:32px}
+  .formula{font-size:1.08rem;padding:10px 12px}
+  .ex{font-size:1.7rem;padding:4px 16px}
+  .pager{padding:10px 12px}
+  .pager button{padding:12px 14px}
+  table{width:calc(100% - 20px);margin:6px 10px 18px}
+}
+
+/* ===== Rapikan tombol, jarak, dan penomoran ===== */
+nav{gap:10px;padding:12px 16px}
+nav a{display:inline-flex;align-items:center;justify-content:center;height:42px;padding:0 18px;border-radius:12px;font-size:.95rem;font-weight:800;line-height:1}
+.pager{gap:14px;padding:12px 22px}
+.pager button{display:inline-flex;align-items:center;justify-content:center;height:48px;min-width:136px;padding:0 20px;border-radius:12px;font-size:1rem;font-weight:800;line-height:1}
+.sno{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:10px;font-size:1rem}
+.pg{display:inline-flex;align-items:center;height:30px;padding:0 12px}
+
+.rule{display:block;padding:0;overflow:hidden}
+.rhead{display:flex;align-items:center;gap:14px;padding:14px 24px;background:#f1f5f9;border-bottom:1px solid #e2e8f0}
+.num{flex:0 0 auto;width:42px;height:42px;margin:0;font-size:1.2rem}
+.rt{font-weight:800;font-size:1rem;color:#334155;letter-spacing:.02em}
+.rule .body{padding:22px 24px 24px}
+.scope>*+*{margin-top:20px!important}
+.formula{padding:14px 20px;line-height:1.9}
+.note{padding:14px 20px;line-height:1.8}
+.exs{margin-top:20px!important;gap:16px}
+.key{padding:16px 20px}
+.kr{margin:10px 0}
+.badlbl{margin-top:26px}
+.intro{margin-bottom:6px}
+.stage{margin:28px 0 14px}
+@media (max-width:600px){
+  .rule{padding:0}
+  .rhead{padding:12px 14px}
+  .num{width:38px;height:38px;margin:0}
+  .rule .body{padding:16px 14px 18px}
+  .pager{gap:8px;padding:10px 12px}
+  .pager button{min-width:96px;padding:0 12px;height:46px;font-size:.95rem}
+  nav{padding:10px 12px}
+}
+
+/* ===== Tab Materi / Kitab ===== */
+.tabs{position:sticky;top:0;z-index:25;display:flex;gap:12px;align-items:center;justify-content:center;height:62px;padding:0 16px;background:#fff;border-bottom:1px solid var(--line)}
+.tabs button{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;min-width:150px;padding:0 22px;border:2px solid #0f766e;border-radius:12px;background:#fff;color:#0f766e;font:800 1rem "Nunito",sans-serif;line-height:1;cursor:pointer}
+.tabs button.on{background:#0f766e;color:#fff}
+nav{top:62px}
+#kitab{display:none;max-width:1080px;margin:0 auto;padding:24px 22px 60px}
+body.view-kitab #kitab{display:block}
+body.view-kitab nav,body.view-kitab main,body.view-kitab .pager{display:none}
+.kcard{background:#fff;border-radius:24px;box-shadow:0 3px 10px #0001;border-top:8px solid #0f766e;overflow:hidden}
+.khead{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:22px 28px;border-bottom:1px solid #e2e8f0}
+.khead h2{margin:0;flex:1 1 260px;font-size:1.45rem}
+.khead small{display:block;margin-top:4px;font-size:.95rem;font-weight:600;color:#64748b}
+.ksize{display:flex;align-items:center;gap:8px}
+.ksize button{display:inline-flex;align-items:center;justify-content:center;height:44px;min-width:56px;padding:0 14px;border:2px solid #cbd5e1;border-radius:12px;background:#fff;color:#0f172a;font:800 1rem "Nunito",sans-serif;cursor:pointer}
+.ksize button:active{background:#e2e8f0}
+.knote{margin:0;padding:14px 28px;background:#f8fafc;border-bottom:1px solid #e2e8f0;font-size:1rem}
+.knote b.m{font-family:"Amiri","Scheherazade New",serif;font-size:1.25em}
+.ktext{--ks:2.1rem;direction:rtl;padding:8px 32px 34px}
+.ktext p{margin:0;padding:20px 0;border-bottom:1px dashed #e2e8f0;font-family:"Amiri","Scheherazade New","Noto Naskh Arabic","Traditional Arabic",serif;font-size:var(--ks);line-height:2.6;color:#374151;text-align:right}
+.ktext p:last-child{border-bottom:0}
+.ktext p.kfasl{text-align:center;font-weight:700;color:#0f172a;border-bottom:2px solid #0f766e}
+.matn{font-weight:700;color:#0f172a}
+@media (max-width:600px){
+  .tabs button{min-width:0;flex:1}
+  #kitab{padding:14px 10px 50px}
+  .khead{padding:16px}
+  .knote{padding:12px 16px}
+  .ktext{padding:4px 16px 24px}
+  .ktext{--ks:1.7rem}
+}
+@media print{.tabs{display:none}}
+
+/* ===== Mode Baca / Belajar / Tebak ===== */
+.fam-m{--ab:#dbeafe;--ac:#3b82f6;--at:#1e3a8a}
+.fam-f{--ab:#dcfce7;--ac:#22c55e;--at:#14532d}
+.fam-o{--ab:#ffedd5;--ac:#f97316;--at:#7c2d12}
+.fam-p{--ab:#f3e8ff;--ac:#a855f7;--at:#581c87}
+.fam-t{--ab:#fce7f3;--ac:#ec4899;--at:#831843}
+.fam-n{--ab:#e2e8f0;--ac:#64748b;--at:#1e293b}
+.fam-k{--ab:#cffafe;--ac:#06b6d4;--at:#164e63}
+.rchip{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:10px;font-weight:800;font-size:1rem;line-height:1;background:var(--ab);border:2px solid var(--ac);color:var(--at)}
+.ann{border-radius:8px;padding:0 4px;border-bottom:3px solid transparent;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#kitab[data-mode="belajar"] .ann,#kitab[data-mode="tebak"] .ann.done,#kitab[data-mode="tebak"] .ann.gave{background:var(--ab);border-bottom-color:var(--ac)}
+#kitab[data-mode="belajar"] .ann,#kitab[data-mode="tebak"] .ann{cursor:pointer}
+#kitab[data-mode="tebak"] .ann:not(.done):not(.gave){border-bottom:3px dotted #94a3b8}
+#kitab[data-mode="tebak"] .ann:not(.done):not(.gave):hover{background:#f1f5f9}
+.ann.sel{outline:3px solid #0f766e;outline-offset:2px}
+.kmodes{display:flex;flex-wrap:wrap;gap:12px;padding:18px 28px 0}
+.kmodes button{display:inline-flex;align-items:center;justify-content:center;height:44px;min-width:132px;padding:0 20px;border:2px solid #0f766e;border-radius:12px;background:#fff;color:#0f766e;font:800 1rem "Nunito",sans-serif;line-height:1;cursor:pointer}
+.kmodes button.on{background:#0f766e;color:#fff}
+.kstat{display:none;flex-wrap:wrap;align-items:center;gap:12px;padding:14px 28px 0}
+.kstat .st{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:10px;background:#f1f5f9;font-size:1rem}
+.kstat button{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 16px;border:2px solid #cbd5e1;border-radius:10px;background:#fff;color:#0f172a;font:800 .95rem "Nunito",sans-serif;line-height:1;cursor:pointer}
+.knote{margin-top:16px}
+.kleg{display:none;flex-wrap:wrap;gap:8px;padding:14px 28px 14px;border-bottom:1px solid #e2e8f0;background:#f8fafc}
+#kitab:not([data-mode="baca"]) .kleg{display:flex}
+.kleg .rchip{height:30px;padding:0 12px;font-size:.88rem}
+#kitab[data-mode="baca"] .knote{border-bottom:1px solid #e2e8f0}
+.ksheet{position:fixed;left:0;right:0;bottom:0;z-index:40;transform:translateY(105%);transition:transform .25s ease;pointer-events:none}
+.ksheet.open{transform:none;pointer-events:auto}
+.ksheet .sin{max-width:780px;margin:0 auto;max-height:74vh;overflow:auto;padding:18px 26px 28px;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -10px 34px #0003}
+.shd{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sq{font-weight:800;font-size:1.05rem;color:#475569}
+.sx{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:2px solid #cbd5e1;border-radius:12px;background:#fff;color:#0f172a;font:800 1.1rem "Nunito",sans-serif;cursor:pointer}
+.sar{margin:10px 0 16px;padding:4px 14px;border-radius:14px;background:#f8fafc;text-align:center;font-size:2.3rem;line-height:1.9;color:#0f172a}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 10px;border:2px solid #cbd5e1;border-radius:12px;background:#fff;color:#0f172a;font:800 1.02rem "Nunito",sans-serif;line-height:1.2;cursor:pointer}
+.opt:hover{border-color:#0f766e;background:#f0fdfa}
+.opt.bad{background:#fee2e2;border-color:#f87171;color:#991b1b;opacity:.7;text-decoration:line-through;cursor:default}
+.sfoot{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.slink{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border:2px solid #0f766e;border-radius:12px;background:#fff;color:#0f766e;font:800 1rem "Nunito",sans-serif;line-height:1;cursor:pointer}
+.slink.pri{background:#0f766e;color:#fff}
+.smsg{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:16px 0 4px;font-weight:800;font-size:1.1rem}
+.smsg.ok{color:#166534}
+.smsg.bad{color:#b91c1c}
+.pts{padding:3px 12px;border-radius:8px;background:#fef08a;color:#713f12;font-weight:800}
+.swhy{margin:10px 0 0;padding:14px 18px;border-radius:12px;background:#f8fafc;font-size:1.08rem;line-height:1.85}
+.shint{margin:14px 0 0;padding:12px 16px;border-left:5px solid #f59e0b;border-radius:8px;background:#fffbeb;line-height:1.7}
+.sfin{margin:16px 0 0;padding:14px 18px;border-radius:12px;background:#dcfce7;color:#14532d;font-size:1.1rem}
+.sin.shake{animation:shk .38s}
+@keyframes shk{0%,100%{transform:translateX(0)}20%{transform:translateX(-9px)}40%{transform:translateX(9px)}60%{transform:translateX(-6px)}80%{transform:translateX(6px)}}
+#kitab.sheet-open{padding-bottom:470px}
+.rule.flash{animation:flashrule 2.3s}
+@keyframes flashrule{0%,65%{box-shadow:0 0 0 5px #fde047,0 0 26px #fde047}100%{box-shadow:0 1px 4px #0000000f}}
+#backK{display:none;position:fixed;right:16px;bottom:90px;z-index:35;align-items:center;justify-content:center;height:46px;padding:0 20px;border:0;border-radius:12px;background:#0f172a;color:#fff;font:800 1rem "Nunito",sans-serif;line-height:1;cursor:pointer;box-shadow:0 4px 14px #0005}
+body.from-kitab:not(.view-kitab) #backK{display:inline-flex}
+@media (max-width:600px){
+  .kmodes{padding:14px 16px 0;gap:8px}
+  .kmodes button{flex:1;min-width:0;padding:0 8px;font-size:.92rem}
+  .kstat{padding:12px 16px 0}
+  .kleg{padding:12px 16px}
+  .ksheet .sin{padding:14px 16px 24px}
+  .sar{font-size:1.9rem}
+  .opt{height:54px;font-size:.95rem}
+  .sfoot{gap:10px}
+  .slink{padding:0 14px;font-size:.95rem}
+  #kitab.sheet-open{padding-bottom:520px}
+}
+@media print{.ksheet,#backK{display:none}}
+
+/* ===== Papan skor ===== */
+.lbform{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.lbform input{flex:1 1 180px;height:48px;padding:0 14px;border:2px solid #cbd5e1;border-radius:12px;font:600 16px "Nunito",sans-serif}
+.lbform input:focus{outline:3px solid #0f766e;outline-offset:1px}
+.lbh{margin:18px 0 8px;font-weight:800;font-size:1.1rem}
+.lbl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.lbl li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;background:#f8fafc}
+.lbl li.me{background:#fef08a}
+.lbl .rk{font-weight:800;text-align:center}
+.lbl .nm{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lbl .nm small{display:block;font-weight:600;color:#64748b;font-size:.8rem}
+.lbl .sc{font-weight:800;color:#0f766e}
+.lbmsg{margin:8px 0 0;color:#475569}
+.lbmsg.bad{color:#b91c1c}
+
+/* anotasi bersarang */
+.ann .ann{margin:0 1px}
+#kitab[data-mode="tebak"] .ann .ann:not(.done):not(.gave){background:#fff}
+
+/* ===== UI rapi v2: jarak seimbang, tombol jelas ===== */
+:root{--brand:#0f766e;--brand-d:#115e59;--mut:#64748b;--bd:#e2e8f0;--soft:#f1f5f9}
+body{font-size:17px;line-height:1.65}
+button:focus-visible,nav a:focus-visible{outline:3px solid #0ea5e9;outline-offset:2px}
+header.top{padding:20px 16px 16px}
+header.top h1{font-size:1.4rem;line-height:1.25}
+header.top p{font-size:.95rem}
+/* tab Materi/Kitab: kontrol bersegmen */
+.tabs{height:64px;padding:0 16px;gap:0}
+.tabs button{flex:1;max-width:190px;min-width:0;height:44px;border:1.5px solid var(--brand);border-radius:0;font-size:1rem}
+.tabs button:first-child{border-radius:12px 0 0 12px}
+.tabs button:last-child{border-radius:0 12px 12px 0;border-left:0}
+nav{top:64px;gap:8px;padding:10px 16px;background:#fff}
+nav a{height:36px;padding:0 14px;border-radius:999px;font-size:.88rem;font-weight:700;background:var(--soft);color:#334155}
+nav a:hover{background:#e2e8f0}
+nav a.act{background:var(--brand);color:#fff}
+main{max-width:880px;padding:20px 16px 112px}
+.legend{padding:18px 20px;border-radius:16px;margin:4px 0 8px}
+.legend p{font-size:1rem}
+.stage{font-size:1.2rem;margin:24px 0 12px}
+.steps{gap:10px}
+.step{padding:14px 18px;border-radius:14px}
+.step h3{font-size:1.05rem}
+h2.group{font-size:1.2rem;padding:10px 16px;margin:8px 0 14px;border-radius:12px}
+section.sec{border-radius:18px;margin:0 0 20px;border-top-width:6px}
+.shead{padding:18px 22px 6px;gap:10px}
+.shead h2{font-size:1.35rem}
+.sno{height:30px;font-size:.95rem}
+.intro{padding:4px 22px 8px;font-size:1rem;line-height:1.65}
+.trik{padding:4px 18px 10px;gap:8px}
+.trik div{padding:10px 14px;font-size:1rem;border-width:1.5px}
+.rules{padding:8px 16px 20px;gap:14px}
+.rule{border-radius:14px;box-shadow:none}
+.rhead{padding:10px 16px;gap:12px}
+.num{width:32px;height:32px;font-size:.95rem}
+.rt{font-size:.92rem;color:var(--mut)}
+.rule .body{padding:16px 18px 18px}
+.scope>*+*{margin-top:14px!important}
+.formula{font-size:1.05rem;padding:12px 16px;line-height:1.8}
+.plus,.arrow{margin:0 8px}
+.note{font-size:.98rem;padding:10px 14px;line-height:1.7}
+.words{gap:8px}.word{font-size:1.5rem;padding:0 14px}
+.exs{margin-top:14px!important;gap:12px}
+.ex{font-size:1.75rem;padding:4px 18px;line-height:1.9}
+.exwrap::after{content:"👆 Ketuk untuk melihat kedudukan";display:block;margin-top:4px;font-size:.78rem;color:var(--mut)}
+.exwrap.show::after{content:"Ketuk lagi untuk menutup"}
+.key{font-size:1rem;padding:12px 16px;line-height:1.7}
+.kr{margin:6px 0}
+.badlbl{margin-top:18px}
+table{width:calc(100% - 32px);margin:6px 16px 18px}
+.foot{padding:0 22px 16px}
+/* pager bawah: Kembali = sekunder, Lanjut = utama */
+.pager{gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -2px 10px #0000000f}
+.pager button{height:46px;min-width:120px;padding:0 18px;border-radius:12px;font-size:.98rem}
+#prev{background:#fff;color:#334155;border:1.5px solid #cbd5e1}
+#prev:hover{background:var(--soft)}
+#next{background:var(--brand);color:#fff}
+#next:hover{background:var(--brand-d)}
+.pager button:disabled{opacity:.35}
+.pager .mid{font-size:.8rem}
+.pager .mid b{font-size:.92rem}
+.pbar{height:4px;margin:6px auto 0;max-width:220px;border-radius:4px;background:var(--bd);overflow:hidden}
+.pbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+/* Kitab */
+#kitab{max-width:880px;padding:20px 16px 60px}
+.kcard{border-radius:18px;border-top-width:6px}
+.khead{padding:18px 22px;gap:12px}
+.khead h2{font-size:1.25rem}
+.khead small{font-size:.9rem}
+.ksize{gap:6px}
+.ksize button{height:40px;min-width:48px;border:1.5px solid #cbd5e1;border-radius:10px;font-size:.95rem}
+.ksize button:hover{background:var(--soft)}
+.ksize button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.kmodes{padding:16px 22px 0;gap:0}
+.kmodes button{flex:1;min-width:0;height:44px;padding:0 8px;border:1.5px solid var(--brand);border-radius:0;font-size:.98rem}
+.kmodes button:first-child{border-radius:12px 0 0 12px}
+.kmodes button:last-child{border-radius:0 12px 12px 0}
+.kmodes button+button{border-left:0}
+.kstat{padding:12px 22px 0;gap:8px}
+.kstat .st{height:36px;font-size:.92rem}
+.kstat button{height:36px;padding:0 14px;border:1.5px solid #cbd5e1;font-size:.9rem}
+.kstat button:hover{background:var(--soft)}
+.knote{margin:12px 22px 0!important;padding:10px 14px;border:0!important;border-radius:10px;background:var(--soft);font-size:.95rem}
+.kleg{padding:12px 22px 4px;border:0;background:none;gap:6px}
+.kleg .rchip{height:28px;font-size:.82rem}
+.ktext{padding:4px 24px 26px}
+.ktext p{padding:16px 0;line-height:2.4}
+/* lembar jawaban */
+.ksheet .sin{max-width:720px;padding:16px 20px 22px;border-radius:20px 20px 0 0}
+.sx{width:40px;height:40px;border-width:1.5px}
+.sar{font-size:2rem;margin:8px 0 14px}
+.opts{gap:10px}
+.opt{height:52px;border-width:1.5px;font-size:1rem}
+.sfoot{gap:10px;margin-top:16px}
+.slink{height:46px;border-width:1.5px;font-size:.98rem}
+.slink.pri{margin-left:auto}
+.smsg{margin:12px 0 4px;font-size:1.05rem}
+.swhy{font-size:1rem;padding:12px 16px;line-height:1.75}
+#backK{bottom:84px;height:44px}
+@media (max-width:600px){
+ header.top{padding:16px 14px 12px}
+ header.top h1{font-size:1.2rem}
+ .tabs{padding:0 12px}
+ nav{padding:8px 12px}
+ main{padding:14px 10px 108px}
+ .shead{padding:16px 16px 6px}
+ .shead h2{font-size:1.2rem}
+ .intro{padding:4px 16px 8px}
+ .trik{padding:4px 12px 8px}
+ .rules{padding:6px 10px 16px;gap:12px}
+ .rhead{padding:8px 12px}
+ .rule .body{padding:14px 12px 16px}
+ .formula{font-size:1rem;padding:10px 12px}
+ .ex{font-size:1.6rem;padding:2px 14px}
+ table{width:calc(100% - 20px);margin:6px 10px 16px}
+ .pager{gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+ .pager button{min-width:0;height:44px;padding:0 12px;font-size:.92rem}
+ #kitab{padding:12px 8px 50px}
+ .khead{padding:14px 16px}
+ .kmodes{padding:14px 14px 0}
+ .kmodes button{font-size:.9rem;padding:0 4px}
+ .kstat{padding:10px 14px 0}
+ .knote{margin:10px 14px 0!important}
+ .kleg{padding:10px 14px 2px}
+ .ktext{padding:2px 14px 20px}
+ .ksheet .sin{padding:14px 14px 20px}
+ .sfoot .slink{flex:1 1 auto}
+ .slink.pri{margin-left:0}
+}
+
+/* ===== Latihan baca bersuara (mode Baca) ===== */
+.krec{display:none;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 22px 0;padding:12px 14px;border:1.5px solid var(--bd);border-radius:12px;background:#fff}
+#kitab[data-mode="baca"] .krec{display:flex}
+.krec label{font-weight:700;font-size:.92rem;color:#334155}
+.krec select{height:40px;padding:0 10px;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;font:600 16px "Nunito",sans-serif}
+.krec .mic{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--brand);color:#fff;font:800 1rem "Nunito",sans-serif;cursor:pointer}
+.krec .mic.rec{background:#dc2626}
+.krec .mic.rec::before{content:"";width:10px;height:10px;border-radius:50%;background:#fff;animation:blink 1s infinite}
+.krec .mic:disabled{opacity:.5;cursor:default}
+@keyframes blink{50%{opacity:.2}}
+.krec .rst{height:40px;padding:0 14px;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;font:800 .9rem "Nunito",sans-serif;cursor:pointer}
+.kst{flex:1 1 100%;margin:0;font-size:.92rem;color:#475569}
+.kst.bad{color:#b91c1c}
+.krout{margin:10px 22px 0}
+.krout:empty{display:none}
+.krout .sum{margin:0 0 10px;font-weight:700;color:#334155}
+.rstat{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.rstat .rs{display:inline-flex;align-items:center;gap:4px;height:36px;padding:0 12px;border-radius:10px;background:var(--soft);font-size:.92rem}
+.rstat .rs:first-child{background:#dcfce7}.rstat .rs:nth-child(2),.rstat .rs:nth-child(3){background:#fee2e2}.rstat .rs:last-child{background:#fef08a}
+.krout ol{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.krout li{padding:8px 12px;border-radius:10px;background:#fef2f2;border:1.5px solid #fecaca}
+.krout .ok{font-family:"Amiri",serif;font-size:1.35rem;color:#14532d}
+.krout .hd{font-family:"Amiri",serif;font-size:1.2rem;color:#991b1b}
+.krout small{display:block;color:#475569}
+#kitab[data-mode="baca"] .ann.rd-bad{background:#fee2e2;border-bottom:3px solid #dc2626;border-radius:6px}
+@media (max-width:600px){.krec{margin:10px 14px 0}.krout{margin:10px 14px 0}}
+
+/* ===== Kitab: urutan & bentuk lebih jelas ===== */
+.knote{background:#ecfdf5!important;color:#065f46;border-left:4px solid var(--brand)!important;border-radius:8px}
+.kstat{align-items:center;gap:10px;padding:12px 22px 0}
+.kprog{flex:1 1 100%;min-width:0}
+.kpt{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.95rem;color:#334155}
+.kbar{height:6px;margin-top:6px;border-radius:6px;background:var(--bd);overflow:hidden}
+.kbar i{display:block;height:100%;background:var(--brand);transition:width .3s}
+.kstat button{height:38px;padding:0 12px;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;font-size:.88rem}
+.kleg{align-items:center;gap:6px 14px;padding:14px 22px 6px;margin-top:12px;border-top:1px solid var(--bd)!important}
+.klt{font-size:.85rem;font-weight:800;color:var(--mut)}
+.kdot{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;font-weight:700;color:#334155}
+.kdot::before{content:"";width:12px;height:12px;border-radius:4px;background:var(--ab);border:2px solid var(--ac)}
+.krec{gap:8px 10px}
+.krec label{flex:0 0 auto}
+.krec select{flex:1 1 140px;min-width:0}
+.krec .mic{flex:0 0 auto}
+.krec.off{display:none!important}
+@media (max-width:600px){.kstat{padding:10px 14px 0}.kleg{padding:12px 14px 4px;margin-top:10px}}
+
+/* ===== Tab utama Materi/Kitab: lebih menonjol ===== */
+.tabs{height:68px;gap:8px;padding:0 12px;background:#0f172a;border-bottom:0;box-shadow:0 2px 8px #0000002e}
+.tabs button,.tabs button:first-child,.tabs button:last-child{flex:1;max-width:220px;height:48px;border:0;border-radius:12px;background:#1e293b;color:#cbd5e1;font-size:1.05rem;font-weight:800}
+.tabs button:not(.on):hover{background:#334155;color:#fff}
+.tabs button.on{background:#fff;color:#0f766e;box-shadow:0 3px 10px #0006}
+.tabs button:focus-visible{outline:3px solid #38bdf8;outline-offset:2px}
+nav{top:68px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <h1>Langkah Mudah Memahami Materi dan Kedudukan</h1>
+  <p>BAB I: TAQṬĪ‘ <span class="ar" dir="rtl" lang="ar">(تقطيع)</span></p>
+</header>
+
+<div class="tabs" id="tabs">
+  <button type="button" data-v="materi" class="on">📘 Materi</button>
+  <button type="button" data-v="kitab">📖 Kitab</button>
+</div>
+
+<nav id="nav"></nav>
+
+<main>
+
+<div class="page" id="p0">
+<div class="legend">
+  <h3>👆 Cara memakai halaman ini</h3>
+  <p style="margin-top:0">1. Baca <b>keterangan</b> (rumus) di tiap kartu, misalnya “isim pertama + isim kedua”.<br>
+  2. Lihat <b>contoh Arab</b>-nya, lalu coba tebak kedudukan tiap kata.<br>
+  3. <b>Ketuk contoh Arab</b>: kata-katanya berwarna dan muncul keterangan kedudukannya. Ketuk lagi untuk menutup.</p>
+  <p>Warna mengikuti urutan rumus: bagian pertama <b style="color:#1e3a8a">biru</b>, kedua <b style="color:#c2410c">oranye</b>, ketiga <b style="color:#15803d">hijau</b>. <b style="background:#fde047;padding:0 6px;border-radius:4px">Kuning</b> = bagian yang dicari.</p>
+</div>
+
+<div class="stage"><span class="b">A</span> Tahap Pertama</div>
+<div class="steps">
+  <div class="step">
+    <h3>1. Guru membaca lafaz, murid menirukan bacaan guru.</h3>
+  </div>
+  <div class="step">
+    <h3>2. Ajarkan nada cara membaca yang benar dan baik.</h3>
+    <div class="pitch">
+      <div class="hi">⬆ Mubtadā’ → nada tinggi</div>
+      <div class="lo">⬇ Khabar → nada rendah</div>
+    </div>
+  </div>
+  <div class="step">
+    <h3>3. Ajarkan cara berhenti dalam membaca.</h3>
+    <p style="margin:4px 0">Contoh, berhenti setelah:</p>
+    <ul>
+      <li>Susunan <i>jār-majrūr</i></li>
+      <li>Susunan <i>iḍāfah</i></li>
+      <li>Isim <i>isyārah</i> dengan <i>musyār ilaih</i></li>
+    </ul>
+  </div>
+  <div class="step">
+    <h3>4. Ajarkan simbol-simbol bacaan.</h3>
+    <p style="margin:6px 0"><span class="sym">Δ</span> Membedakan fi‘il <i>majhūl</i> dan fi‘il <i>ma‘lūm</i>: jika fi‘il <i>majhūl</i>, pakai kode “segitiga” (Δ).</p>
+    <p style="margin:6px 0"><span class="sym"><span class="dbl">__</span></span> Membedakan <i>fā‘il</i> atau <i>maf‘ūl bih</i>: jika <i>maf‘ūl bih</i>, pakai kode “garis dua di bawah” (<span class="dbl">&nbsp;&nbsp;&nbsp;&nbsp;</span>).</p>
+  </div>
+</div>
+
+</div>
+
+<div id="app"></div>
+
+</main>
+
+<section id="kitab"></section>
+<button id="backK" type="button">↩ Kembali ke Kitab</button>
+
+<div class="pager">
+  <button id="prev" type="button">‹ Kembali</button>
+  <div class="mid"><b id="pgTitle"></b><span id="pgInfo"></span><div class="pbar"><i id="pgBar"></i></div></div>
+  <button id="next" type="button">Lanjut ›</button>
+</div>
+
+
+<script>
+/*
+  Penanda pada contoh Arab:
+  ‹0 teks›  = kata milik kotak rumus ke-0 (‹1 …› = kotak ke-1, dst.)
+  {teks}    = bagian yang dicari (sorot kuning)
+*/
+var AR = /[\u0600-\u06FF\u0750-\u077F]+(?:[ ]+[\u0600-\u06FF\u0750-\u077F]+)*/g;
+function fm(t){ return t.replace(AR, function(m){ return '<span class="ar" dir="rtl" lang="ar">'+m+'</span>'; }); }
+var CUR="";
+function lab(s){ return s.slice(s.indexOf("|")+1); }
+function seg(s){
+  return s.replace(/\{/g,'<mark>').replace(/\}/g,'</mark>')
+    .replace(/‹(\d) /g,function(m,k){ return '<span class="seg k'+k+'">'; })
+    .replace(/›/g,'</span>');
+}
+function exs(list,c,goal){
+  return '<div class="exs">'+list.map(function(s){
+    var keys={}, m, re=/‹(\d) ([^›]*)›/g;
+    while((m=re.exec(s))){ (keys[m[1]]=keys[m[1]]||[]).push(m[2].replace(/[{}]/g,'')); }
+    var key='';
+    Object.keys(keys).sort().forEach(function(k){
+      if(!c||!c[k]) return;
+      key+='<div class="kr"><span class="kc k'+k+'">'+fm(lab(c[k]))+'</span> = <span class="ar" dir="rtl" lang="ar">'+keys[k].join(' … ')+'</span></div>';
+    });
+    if(s.indexOf('{')>-1) key+='<div class="kr"><span class="kc kt">Yang dicari</span> = '+fm(goal)+'</div>';
+    return '<div class="exwrap"><div class="ex" dir="rtl" lang="ar">'+seg(s)+'</div><div class="key">'+key+'</div></div>';
+  }).join('')+'</div>';
+}
+function formula(r){
+  var h='<div class="formula">'+r.c.map(function(x){return fm(lab(x));}).join('<span class="plus">+</span>');
+  if(r.res) h+='<span class="arrow">➜</span><span class="res">'+fm(r.res)+'</span>';
+  if(r.tag) h+=' <span class="tag">'+r.tag+'</span>';
+  return h+'</div>';
+}
+function scope(r){
+  var h='<div class="scope">';
+  if(r.c) h+=formula(r);
+  if(r.n) h+='<p class="note">💡 '+fm(r.n)+'</p>';
+  if(r.words) h+='<div class="words">'+r.words.map(function(w){return '<span class="word ar" dir="rtl" lang="ar">'+w+'</span>';}).join('')+'</div>';
+  if(r.ex) h+=exs(r.ex,r.c,r.res||CUR);
+  return h+'</div>';
+}
+function rule(r,label,total){
+  var t=!total?'Dasar':(total===1?'Aturan':'Aturan '+label+' dari '+total);
+  var h='<article class="rule"><div class="rhead"><span class="num">'+label+'</span><span class="rt">'+t+'</span></div><div class="body">'+scope(r);
+  if(r.more){ h+='<span class="badlbl">⚠ '+fm(r.more.title)+'</span><div class="bad">'+scope(r.more)+'</div>'; }
+  return h+'</div></article>';
+}
+
+var COLORS=["#0ea5e9","#16a34a","#f97316","#7c3aed","#e11d48","#0d9488","#ca8a04","#2563eb","#db2777","#65a30d","#ea580c","#0891b2","#9333ea","#dc2626","#059669","#4f46e5","#b45309"];
+
+var S=[
+{group:"1. Mengenalkan Susunan Kecil", gnote:"Ada tiga hal:", no:"1.a", id:"jar", t:"Susunan Jār-Majrūr", pg:6,
+ intro:"Isim yang dimasuki huruf jer itu dibaca “jer”, dan disebut susunan jār-majrūr.",
+ rules:[
+  {c:["h|Huruf jer","i|Isim (dibaca jer)"], res:"Susunan jār-majrūr", ex:["‹0 من› ‹1 الجنابة›"]}
+ ]},
+
+{no:"1.b", id:"idafah", t:"Susunan Iḍāfah", pg:6,
+ lead:{c:["i|Muḍāf = isim pertama","j|Muḍāf ilaih = isim kedua"],
+       n:"Menyandarkan satu isim pada isim lain disebut susunan iḍāfah. Muḍāf: i‘rabnya sesuai amil yang masuk. Muḍāf ilaih: i‘rabnya dibaca Jer.",
+       ex:["‹0 صاحب› ‹1 الضرورة›"]},
+ sub:"Cara mengenal susunan iḍāfah:",
+ rules:[
+  {c:["i|Isim pertama (tidak ber-AL)","i|isim kedua (ber-AL)"], ex:["‹0 صاحب› ‹1 الضرورة›"]},
+  {c:["i|Isim pertama nakirah","i|isim kedua nakirah (bukan isim ṣifat¹)"], ex:["أنه ‹0 دم› ‹1 ترتيب›"]},
+  {c:["i|Isim pertama (tidak ber-AL)","i|isim mauṣūl"], ex:["‹0 مطالبة› ‹1 من›","من ‹0 صور› ‹1 الذي›"]},
+  {c:["h|Lafaz (ومعنى)","i|muḍāf ilaih"], ex:["‹0 ومعنى› ‹1 تخللت›"]}
+ ],
+ foot:"¹ Isim ṣifat: isim fā‘il dan isim maf‘ūl."},
+
+{no:"1.c", id:"naat", t:"Susunan Na‘at-Man‘ūt", pg:7,
+ sub:"Cara mengenal susunan na‘at-man‘ūt:",
+ rules:[
+  {c:["i|Isim pertama nakirah","i|isim kedua nakirah (isim ṣifat)"], ex:["مع ‹0 حيوان› ‹1 طاهر›"]},
+  {c:["i|Isim pertama ma‘rifat","i|isim kedua ma‘rifat (isim ṣifat)"], ex:["من ‹0 الماء› ‹1 المتنجس›"]},
+  {c:["i|Isim pertama nakirah","i|isim kedua nakirah (isim tafḍīl)"], ex:["أو أركبها ‹0 شخصا› ‹1 أثقل› منه"]},
+  {c:["i|Isim pertama nakirah","i|isim kedua nakirah (isim nasab)"], ex:["بغير ‹0 ذكاة› ‹1 شرعية›"]},
+  {c:["i|Isim pertama ma‘rifat","i|isim kedua ma‘rifat (isim nasab)"], ex:["و‹0 الأرض› ‹1 الترابية›"]},
+  {c:["i|Isim pertama ma‘rifat","i|isim kedua isim ‘Adad"], ex:["و‹0 القسم› ‹1 الرابع›"]}
+ ]},
+
+{group:"2. Mengenalkan Susunan Besar", no:"2.a", id:"fail", t:"Fā‘il", pg:7,
+ sub:"Cara mengenal fā‘il:",
+ rules:[
+  {c:["f|Fi‘il ma‘lūm (mużakkar)","i|isim (mużakkar)"], ex:["‹0 وجب› ‹1 {الصوم}›"]},
+  {c:["f|Fi‘il ma‘lūm (muannaṡ)","i|isim (muannaṡ)"], ex:["‹0 وجبت› ‹1 {الصلاة}›"]},
+  {c:["f|Fi‘il lāzim","i|isim ber-AL"], ex:["‹0 ويصح› ‹1 {التطهير}›"]},
+  {c:["f|Fi‘il muta‘addī","i|isim (isim fā‘il)"], ex:["‹0 وينوي› ‹1 {الغاسل}› رفع الحدث"]},
+  {c:["f|Fi‘il ma‘lūm","i|ḍamīr muttaṣil maḥal rafa‘"], ex:["وإنما ‹0 يزكي›‹1 {ان}›","‹0 ضرب›‹1 {تُ}› زيدا"]},
+  {c:["f|Fi‘il ma‘lūm","j|jār-majrūr","i|fā‘il"], ex:["‹0 وجب› ‹1 عليه› ‹2 {استقبالها}›"]},
+  {c:["f|Fi‘il ma‘lūm","f|fi‘il diawali (أنْ)"], ex:["‹0 ويجوز› ‹1 {أن يخرج}›"]},
+  {c:["f|Fi‘il ma‘lūm","i|isim mauṣūl (مَنْ) / (ما)"], ex:["كأن ‹0 يقول› ‹1 {مَن}› أقرّ"]},
+  {c:["f|Fi‘il ma‘lūm","h|(إنّ) / (أنّ)"], ex:["‹0 ويصح› ‹1 {أنه}›"]},
+  {c:["f|Fi‘il ma‘lūm","i|isim ‘Adad"], ex:["‹0 ويحرم› بالحيض ‹1 {ثمانية أشياء}›"]},
+  {c:["f|Fi‘il ma‘lūm","i|ḍamīr muttaṣil maḥal naṣab","i|isim"], ex:["‹0 صحح›‹1 ه› ‹2 {النووي}›"]}
+ ]},
+
+{no:"2.b", id:"naib", t:"Nā’ibul-Fā‘il", pg:8,
+ sub:"Cara mengenal nā’ibul-fā‘il:",
+ rules:[
+  {c:["f|Fi‘il majhūl (mużakkar)","i|isim (mużakkar)"], ex:["‹0 ويغسل› ‹1 {الإناء}›"]},
+  {c:["f|Fi‘il majhūl","i|ḍamīr muttaṣil maḥal rafa‘"], ex:["‹0 ويشترط› ‹1 {أنه}›"]},
+  {c:["f|Fi‘il majhūl","j|jār-majrūr","i|nā’ibul-fā‘il"], ex:["‹0 ويشترط› ‹1 في الصلاة› ‹2 {ستر العورة}›"]},
+  {c:["f|Fi‘il majhūl","f|fi‘il diawali (أنْ)"], ex:["‹0 ويكره› في الاستنجاء ‹1 {أن يقول}›"]},
+  {c:["f|Fi‘il majhūl","i|isim mauṣūl (مَنْ) / (ما)"], ex:["‹0 لا يحتمل› في الخوف ‹1 {ما}›"]},
+  {c:["f|Fi‘il majhūl","h|(إنّ) / (أنّ)"], ex:["‹0 وقيل› ‹1 {إنه}› من أهل الخير"]},
+  {c:["f|Fi‘il majhūl","i|isim ‘Adad"], ex:["‹0 ويخرج› من ذلك ‹1 {ربع العشر}›"]},
+  {c:["f|Fi‘il majhūl","j|jār-majrūr (بِ) / (عن)"], ex:["‹0 ويحكم› ‹1 {بإسلامه}›","‹0 ويعفى› ‹1 {عنه}›"]}
+ ]},
+
+{no:"2.c", id:"mafbih", t:"Maf‘ūl Bih", pg:9,
+ sub:"Cara mengenal maf‘ūl bih:",
+ rules:[
+  {c:["f|Fi‘il muta‘addī"], res:"Maf‘ūl bih (dibaca naṣab)", n:"Maf‘ūl bih di-naṣab-kan oleh fi‘il muta‘addī. Di antara lafaz-lafaz muta‘addī adalah:",
+   words:["أخذ - يأخذ","ترك - يترك","قصد - يقصد","ذكر - يذكر","بلغ - يبلغ","نوى - ينوي","جعل - يجعل","رأى - يرى","قال - يقول","اختار - يختار","مسح - يمسح","غسل - يغسل"]},
+  {c:["f|Fi‘il ma‘lūm (mużakkar)","i|isim (muannaṡ)"], ex:["‹0 ويستر› ‹1 {العورة}›","‹0 ويذكر› ‹1 {التسمية}›"]},
+  {c:["f|Fi‘il muta‘addī","i|isim (bukan isim fā‘il)"], ex:["‹0 وينوي› ‹1 {رفع الحدث}›"]},
+  {c:["f|Fi‘il","i|ḍamīr muttaṣil maḥal naṣab"], ex:["‹0 صحح›‹1 {ه}› النووي"]},
+  {c:["f|Fi‘il majhūl","i|ḍamīr muttaṣil maḥal rafa‘","i|isim"], ex:["‹0 ويمنع›‹1 ون› ‹2 {قول الشرك}›"]},
+  {c:["f|Fi‘il muta‘addī","i|isim mauṣūl (ما)"], ex:["وإذا ‹0 نوى› ‹1 {ما}› يعتبر"]},
+  {c:["f|Fi‘il Amar (fā‘il-nya disimpan)","i|maf‘ūl bih"], ex:["‹0 أدخل› ‹1 {هذه الدار}›"]},
+  {c:["f|Fi‘il ber-wāqi‘ mutakallim waḥdah","i|maf‘ūl bih"], ex:["‹0 اشتريت› ‹1 {هذه الشاة}›","‹0 وأشرب› ‹1 {الماء}›"]},
+  {c:["f|Fi‘il muta‘addī","h|(أنّ)"], ex:["‹0 وأشعر› كلام المصنف ‹1 {أنّ}› الصلاة"]},
+  {c:["f|Fi‘il mazīd satu","i|maf‘ūl bih"], ex:["ما ‹0 يغير› ‹1 {الماء}›","‹0 وأراد› ‹1 {المسح}›"]},
+  {c:["i|Isim mauṣūl","f|ṣilah jumlah fi‘iliyah (fā‘il-nya disimpan)","i|maf‘ūl bih"], ex:["‹0 ما› ‹1 يسع› ‹2 {الميت}›","‹0 لمن› ‹1 قسم› ‹2 {الليل}›"]}
+ ]},
+
+{no:"2.d", id:"mubtada", t:"Mubtadā’", pg:9,
+ sub:"Cara mengenal mubtadā’:",
+ rules:[
+  {c:["i|Isim ma‘rifat","h|diawali Fā’ (setelah titik)"], ex:["{‹1 ف›‹0 الشرط›} الأول"]},
+  {c:["i|Ḍamīr munfaṣil maḥal rafa‘","i|isim"], ex:["و‹0 {أنت}› ‹1 طالق›","‹0 {هو}› ‹1 سكوت›"]},
+  {c:["j|Khabar muqaddam","f|fi‘il diawali (أنْ)"], res:"(أنْ) + fi‘il = mubtadā’", ex:["‹0 فله› ‹1 {أن يحلف}›"]},
+  {c:["h|Isim isyārah di awal kalam, atau isim isyārah yang diawali Wāwu"], ex:["‹0 {وهذا}› ما صححه النووي","‹0 {هذا}› إذا لم يبلغ قلتين"]},
+  {c:["h|Lafaz (سواء)","f|fi‘il setelahnya"], ex:["‹0 سواء› ‹1 {تيمم}›","‹0 سواء› ‹1 {كان}›"]},
+  {c:["h|Lafaz (وكذا)","i|isim setelahnya"], ex:["‹0 وكذا› ‹1 {الميتة}›"]},
+  {c:["h|Lafaz (وفي بعض النسخ)","i|lafaz setelahnya"], ex:["‹0 وفي بعض النسخ› ‹1 {وابن آدم}›"]},
+  {c:["i|Setiap ‘Adad / rincian di awal pembahasan","h|diawali (أحدها)"], ex:["‹1 {أحدها}› النية","و‹0 {الثاني}› غسل الوجه","و‹0 {الثالث}› غسل اليدين"]},
+  {c:["h|Lafaz (بل) dan (لكنْ)","i|isim setelahnya"], ex:["‹0 بل› ‹1 {الأصح}›","‹0 بل› ‹1 {الضابط}›","‹0 لكن› ‹1 {الأول}›","‹0 لكن› ‹1 {الأفضل}›"]},
+  {c:["h|Lafaz (وقوله) sebelum kurung","i|khabar-nya di luar kurung"], ex:["[‹0 {وقوله}› ( ... ) ‹1 ساقطٌ›]"]},
+  {c:["i|Isim tafḍīl diawali Wāwu","h|ada di awal pembahasan"], ex:["‹0 {وأقل}› الكفن","‹0 {والأفضل}› أنها","‹0 {والأصح}› أنه"]},
+  {c:["h|Lafaz (والمراد)","j|jār-majrūr","i|khabar"], res:"(والمراد) = mubtadā’", ex:["‹0 {والمراد}› ‹1 بالمحرَّم› ‹2 من حرُم›"]}
+ ]},
+
+{no:"2.e", id:"khabar", t:"Khabar", pg:10,
+ trik:[["Pertama","mencari isim yang bisa dibaca rafa‘, baik berupa jumlah ismiyah atau tidak."],["Kedua","mencari fi‘il, baik diawali (أنْ) atau tidak."],["Ketiga","mencari susunan jār-majrūr atau ẓaraf."]],
+ sub:"Cara mengenal khabar:",
+ rules:[
+  {c:["j|Jār-majrūr diawali Wāwu"], res:"khabar muqaddam", ex:["‹0 {ومن}›","‹0 {وله}›","‹0 {وفي}›","‹0 {وكذا}›","‹0 {وإليه}›"]},
+  {c:["i|Mubtadā’","f|fi‘il diawali (أنْ) [khabar]"], ex:["‹0 وكيفية الدبغ› ‹1 {أن ينزع}›"]},
+  {c:["i|Mubtadā’","i|isim ‘Adad (khabar)"], ex:["‹0 وفرائض الغسل› ‹1 {ثلاثة أشياء}›"]},
+  {c:["i|Isim ma‘rifat (mubtadā’)","i|isim nakirah (khabar)"], n:"Cari isim nakirah yang dibaca rafa‘ setelah mubtadā’.", ex:["‹0 وعظم الميتة وشعرها› ‹1 {نجس}›"]},
+  {c:["i|Mubtadā’","h|(أنّ) [khabar]"], ex:["‹0 والأصح› ‹1 {أن العقد}›"]},
+  {c:["i|Mubtadā’","f|fi‘il (khabar)"], n:"Dengan catatan, setelah mubtadā’ tidak ada isim yang dibaca rafa‘.", ex:["‹0 وجلود الميتة› ‹1 {تطهر}› بالدباغ"]},
+  {c:["h|Lafaz (أحدها) / hitungan rincian berurutan [mubtadā’]","i|khabar"], ex:["‹0 أحدها› ‹1 {النية}› ‹0 والثاني› ‹1 {غسل الوجه}›"]},
+  {c:["i|Isim nakirah diawali Fā’"], res:"khabar dari mubtadā’ yang dibuang", ex:["‹0 {فمُدٌّ}›","‹0 {فإطعام ستين}›"]},
+  {c:["i|Mubtadā’","j|jār-majrūr (khabar)"], n:"Dengan catatan, setelah mubtadā’ tidak ada kalimat isim yang bisa dibaca rafa‘ atau kalimat fi‘il.", ex:["‹0 وعدتها› ‹1 {بوضع الحمل}›"]},
+  {c:["j|Jār-majrūr diawali Wāwu Ibtidā’"], res:"biasanya khabar muqaddam", ex:["‹0 {وفي بعض النسخ}› تقديم هذا الفصل"],
+   more:{title:"Beda dengan Wāwu ‘Aṭaf:", c:["j|Jār-majrūr didahului Wāwu ‘Aṭaf"], res:"TIDAK bisa jadi khabar muqaddam", ex:["‹0 وفي موضع الشمس› شتاءً"]}},
+  {c:["i|Ḍamīr munfaṣil maḥal rafa‘ setelah mubtadā’"], n:"Terkadang lafaz tersebut sekaligus juga menjadi mubtadā’ (khabar jumlah ismiyah).", ex:["فالحيض ‹0 {هو}› الدم الخارج"]},
+  {c:["h|Lafaz (وكذا) di awal kalam","i|setelahnya kalimat isim (mubtadā’-nya)"], res:"(وكذا) = khabar", ex:["‹0 {وكذا}› ‹1 الميتة›"]},
+  {c:["i|Mubtadā’","h|(أنّ) [khabar]"], ex:["‹0 والحال› ‹1 {أنه}› ماء"]},
+  {c:["j|Jār-majrūr atau ẓaraf di awal kalam"], res:"harus jadi khabar", n:"Kecuali bila terletak setelah (أما), maka tidak boleh jadi khabar.", ex:["و‹0 {لها}› سنة","و‹0 {في بعض نسخ المتن}› تقديم هذا الفصل"]},
+  {c:["h|Terletak setelah lafaz (لغة), (شرعا), (اصطلاحا), (والمراد بـ)"], res:"khabar", ex:["‹0 لغة› {الدعاء}","‹0 وشرعا› {أقوال}","‹0 واصطلاحا› {اسم}","‹0 والمراد ب›الساتر {الحائل}"]}
+ ]},
+
+{group:"3. Mengenalkan Susunan Pelengkap", no:"3.a", id:"mutlaq", t:"Maf‘ūl Muṭlaq", pg:12,
+ sub:"Cara mengenal maf‘ūl muṭlaq:",
+ rules:[
+  {c:["i|Angka puluhan"], res:"selalu maf‘ūl muṭlaq", n:"Jika tidak ada amil. Angka puluhan seperti:", words:["عشرين","ثلاثين","أربعين"]},
+  {c:["i|Maṣdar","i|Nakirah","h|Naṣab"], tag:"MANANA", ex:["‹0 {تقديما}›","يمسح ‹0 {مسح}› مقيم"]},
+  {c:["i|‘Adad mufrad","h|muḍāf pada lafaz (مرات) / (مرة)"], ex:["{‹0 أربع› ‹1 مرات›}"]},
+  {c:["i|‘Adad mufrad","h|muḍāf pada maṣdar"], ex:["{‹0 أربع› ‹1 تكبيرات›}"]},
+  {c:["h|Lafaz (كبَّر - يكبِّر), (صلَّى - يصلِّي)","i|isim ‘Adad (maf‘ūl muṭlaq)"], ex:["‹0 يكبر› ‹1 {أربع تكبيرات}›","‹0 صلى› ‹1 {أربع تكبيرات}›"]}
+ ]},
+
+{no:"3.b", id:"lah", t:"Maf‘ūl Lah", pg:12,
+ sub:"Cara mengenal maf‘ūl lah:",
+ rules:[
+  {c:["i|Biasanya maṣdar","h|setelahnya ada huruf jer-nya"], ex:["‹0 {خوفا}› ‹1 منه›","‹0 {تقربا}› ‹1 إلى الله›"]},
+  {c:["i|Setiap isim naṣab","h|yang menjelaskan alasan suatu pekerjaan"]}
+ ]},
+
+{no:"3.c", id:"maah", t:"Maf‘ūl Ma‘ah", pg:12,
+ intro:"Lafaz yang dipastikan berkedudukan sebagai maf‘ūl ma‘ah: Maf‘ūl Ma‘ah yang terdapat di dalam kitab Fatḥul Qarīb hanya ada 3 (tiga), yaitu:",
+ table:[["1","وعشرا","أربعة أشهر وعشرا","(فصل) في أحكام العدة"],["2","والتكفير","بين الفيئة والتكفير","(فصل) في بيان أحكام الإيلاء"],["3","والتحويط","يجمع بين التراب والتحويط","(فصل) في أحكام إحياء الموات"]]},
+
+{no:"3.d", id:"zharaf", t:"Ẓaraf (Maf‘ūl Fīh)", pg:13,
+ sub:"Cara mengenal ẓaraf:",
+ rules:[
+  {c:["i|Isim zamān-makān","h|terletak setelah fi‘il-nya"], ex:["‹1 يقوم› ‹0 {مقامه}›","‹1 يصرف› ‹0 {مصرفه}›"]},
+  {c:["i|Lafaz yang pasti muḍāf"], res:"adalah ẓaraf", n:"Lihat lagu Al Miftah jilid 2."},
+  {c:["h|Lafaz-lafaz yang biasa menjadi ẓaraf"], words:["يوما","ليلا","نهارا","شهرا","سنة","صيفا","شتاء"]},
+  {c:["h|Lafaz yang muḍāf pada (أيام) / (يوم), (ليل), (أشهر), (سنة)"], res:"menjadi ẓaraf", ex:["‹0 {ثلاثة}› أيام","‹0 {كل}› يوم","‹0 {خمسة}› أشهر","‹0 {كل}› سنة"]},
+  {c:["h|Lafaz (حال), (وقت), (أول), (وسط), (عقب)","h|jika muḍāf"], res:"menjadi ẓaraf", ex:["‹0 {حال}› ‹1 كونه›","‹0 {عقب}› ‹1 الولادة›","‹0 {وسط}› ‹1 النهار›"]}
+ ]},
+
+{no:"3.e", id:"hal", t:"Ḥāl", pg:13,
+ sub:"Cara mengenal ḥāl:",
+ rules:[
+  {c:["i|Isim ṣifat","i|Nakirah²","h|Naṣab"], tag:"SINANA", n:"Dan terletak setelah jumlah.", ex:["نام ‹0 {قاعدا مستلقيا}›"]},
+  {c:["i|Isim tafḍīl nakirah","h|didahului Fā’"], ex:["{‹1 ف›‹0 أقل›}","{‹1 ف›‹0 أكثر›}"]},
+  {c:["f|Jumlah fi‘liyah","h|terletak setelah isim ma‘rifat"], ex:["‹1 الله› ‹0 {تعالى}›"]},
+  {c:["h|Setiap lafaz (بَدَلَ)"], res:"selalu menjadi ḥāl", ex:["‹0 {بدل}› جميع","‹0 {بدلا}›"]}
+ ],
+ foot:"² Jika bukan isim ṣifat atau nakirah maka harus mengira-ngirakan keduanya (lihat: Lafaz-lafaz yang biasa menjadi ḥāl dalam “Panduan Taqrib”)."},
+
+{no:"3.f", id:"tamyiz", t:"Tamyīz", pg:13,
+ sub:"Cara mengenal tamyīz:",
+ rules:[
+  {c:["i|‘Adad murakkab","t|tamyīz"], ex:["‹0 خمسة عشر› ‹1 {يوما}›"]},
+  {c:["i|Hitungan puluhan","t|tamyīz"], ex:["‹0 عشرين› ‹1 {جذعة}›"]},
+  {c:["i|Batasan","t|tamyīz"], ex:["‹0 وحده› ‹1 {عرضا}›","‹0 وحده› ‹1 {طولا}›"]},
+  {c:["i|Isim tafḍīl","t|tamyīz"], ex:["‹0 أشد› ‹1 {استحبابا}›","‹0 أكثر› ‹1 {فعلا}›"]},
+  {c:["h|Sebagian lafaz yang menjadi tamyīz"], words:["طولا","عرضا","نفسا","جزءا"]}
+ ]},
+
+{no:"3.g", id:"nawasikh", t:"‘Āmil Nawāsikh", pg:14,
+ sub:"Sekelumit perihal ‘Āmil Nawāsikh:",
+ rules:[
+  {c:["i|Ḍamīr yang gandeng dengan ‘Āmil Nawāsikh"], res:"menjadi isim-nya"},
+  {c:["j|Ẓaraf dan jār-majrūr","h|terletak setelah ‘Āmil Nawāsikh"], res:"menjadi khabar-nya"}
+ ]},
+
+{no:"3.h", id:"kana", t:"(كان) dan Saudaranya", pg:14,
+ rules:[
+  {c:["h|Setelah (كان) dan saudaranya","i|isim ma‘rifat"], res:"menjadi isim-nya", ex:["‹0 وتكون› ‹1 {النية}› عند غسل أول جزء"]},
+  {c:["h|Setelah (كان) dan saudaranya","i|isim nakirah"], res:"menjadi khabar-nya", ex:["‹0 ولو كانت› ‹1 {أمة}›"]},
+  {c:["h|Setelah (كان) dan saudaranya","j|ẓaraf atau jār-majrūr"], res:"menjadi khabar-nya", ex:["أن ‹0 يكون› ‹1 {له}› دون الحولين"]},
+  {c:["h|Gandeng dengan (كان) dan saudaranya","i|ḍamīr muttaṣil maḥal rafa‘"], res:"menjadi isim-nya", ex:["أن ‹0 يكون›‹1 {وا}› في منعه"]},
+  {c:["h|(كان) berupa maṣdar (كون)","i|isim-nya dibaca jer"], res:"menjadi muḍāf ilaih", ex:["‹0 كون› ‹1 {الدين}› ثابتا"]},
+  {c:["h|Setelah (لَوْ)","i|isim nakirah dibaca naṣab"], res:"khabar dari (كان) yang dibuang", ex:["‹0 ولو› ‹1 {مبعضا}›"]},
+  {c:["h|Susunan seperti (فرضا أو نفلا)","i|dua isim dibaca naṣab, dipisah oleh (أو)"], res:"khabar (كان) yang dibuang", n:"Kecuali ada amil sebelumnya.", ex:["‹0 {فرضا}› أو ‹0 {نفلا}›"]},
+  {c:["h|Susunan seperti (رجلا كان أو امرأة)"], res:"khabar (كان) yang didahulukan", n:"Artinya: khabar (كان) berada di depan dan dibaca naṣab, lalu isim-nya kebanyakan disimpan.", ex:["‹0 {رجلا}› كان أو امرأة"]},
+  {c:["h|Sebelum (كان) ada lafaz (أيّ)"], res:"disebut (كان تام), yakni tidak butuh khabar", ex:["في ‹0 {أي}› موضع كان"]},
+  {c:["f|Fi‘il yang terletak setelah (كان)"], res:"menjadi khabar-nya", ex:["كان ‹0 {يشرب}›"]},
+  {c:["h|Saudara (كان): (ليس)","j|khabar-nya kebanyakan jār-majrūr dengan huruf jer Bā’"], n:"Kecuali lafaz (ليس بغاة).", ex:["ف‹0 {ليس}› ‹1 بحرام›"]}
+ ]},
+
+{no:"3.i", id:"inna", t:"(إنّ) dan Saudaranya", pg:15,
+ rules:[
+  {c:["i|Isim mu‘rab atau isim mabnī","h|gandeng dengan (إنّ) dan saudaranya"], res:"menjadi isim-nya", ex:["‹1 فإن› ‹0 {شعره}› طاهر","‹1 فإن›‹0 {ه}› يمنع إطلاق اسم الماء"]},
+  {c:["h|Setelah (إنّ) dan saudaranya","i|isim yang dibaca rafa‘"], res:"menjadi khabar-nya", ex:["‹0 فإن› شعره ‹1 {طاهر}›"]},
+  {c:["h|Setelah (إنّ) dan saudaranya, tanpa pemisah","j|ẓaraf atau jār-majrūr"], res:"menjadi khabar-nya (isim-nya di setelahnya)", ex:["على ‹0 أن› ‹1 {في كل أربعين}› بنت لبون"]},
+  {c:["j|Ẓaraf atau jār-majrūr","h|setelah isim-nya (إنّ) dan saudaranya"], res:"TIDAK boleh jadi khabar-nya", n:"Kecuali setelahnya tidak ada isim yang dibaca rafa‘, maka ẓaraf atau jār-majrūr menjadi khabar-nya.", ex:["‹1 لأن ذكاته› ‹0 {في ذكاة أمه}›"]},
+  {c:["i|Ḍamīr gandeng dengan (إنّ) dan saudaranya"], res:"menjadi isim-nya", n:"Kebanyakan khabar-nya berupa nakirah.", ex:["فإن‹0 {ه}› طاهر"]},
+  {c:["f|Kalimat fi‘il","h|setelah (إنّ) dan saudaranya"], res:"menjadi khabar-nya", ex:["‹1 فإنه› ‹0 {يمنع}›"]}
+ ]},
+
+{no:"3.j", id:"athaf", t:"Ma‘ṭūf", pg:"Tambahan",
+ intro:"Ma‘ṭūf adalah lafaz yang mengikuti lafaz sebelumnya karena dihubungkan dengan huruf ‘aṭaf (وَ، أَوْ، ثُمَّ). I‘rab-nya ikut lafaz yang diikutinya.",
+ sub:"Cara mengenal ma‘ṭūf:",
+ rules:[
+  {c:["h|Huruf ‘aṭaf (وَ، أَوْ، ثُمَّ)","i|isim setelahnya"], res:"ma‘ṭūf, harakat akhirnya ikut isim sebelumnya", n:"Tengok ke belakang: kalau isim yang diikuti dibaca jer, ma‘ṭūf-nya juga jer.", ex:["(البول) ‹0 و›‹1 {الغائط}›","بالماء ‹0 أو› ‹1 {الحجر}›"]},
+  {c:["h|Huruf ‘aṭaf","f|fi‘il setelahnya"], res:"ma‘ṭūf pada fi‘il sebelumnya, ikut naṣab atau jazm-nya", ex:["أن لا يجف … ‹0 ولا› ‹1 {ينتقل}›","أن يستنجي … ‹0 ثم› ‹1 {يتبعها}›"]},
+  {c:["h|Wāwu di awal kalimat baru"], res:"BUKAN ‘aṭaf (wāwu isti’nāf)", n:"Lafaz setelahnya dicari kedudukannya sendiri, misalnya menjadi mubtadā’ atau fi‘il.", ex:["‹0 و›{الواجب} ثلاث مسحات","‹0 و›{شرط} إجزاء الاستنجاء"]}
+ ]}
+];
+
+var app=document.getElementById("app"), nav=document.getElementById("nav"), out="", navh="";
+S.forEach(function(s,idx){
+  var col=COLORS[idx%COLORS.length]; CUR=s.t;
+  out+='<div class="page">'+(idx===0?'<div class="stage"><span class="b">B</span> Tahap Kedua</div>':'');
+  if(s.group){
+    out+='<h2 class="group">'+fm(s.group)+'</h2>'+(s.gnote?'<p style="margin:6px 4px;font-weight:700">'+s.gnote+'</p>':'');
+  }
+  navh+='<a href="#" data-p="'+(idx+1)+'">'+s.no+' '+fm(s.t||"")+'</a>';
+  out+='<section class="sec" id="'+s.id+'" style="--c:'+col+'"><div class="shead"><span class="sno">'+s.no+'</span><h2>'+fm("Menentukan "+s.t)+'</h2><span class="pg">📖 '+(typeof s.pg==="number"?"hlm. "+s.pg:s.pg)+'</span></div>';
+  if(s.intro) out+='<p class="intro">'+fm(s.intro)+'</p>';
+  if(s.lead) out+='<div class="rules">'+rule(s.lead,"★")+'</div>';
+  if(s.trik){
+    out+='<p class="intro"><b>Trik menentukan khabar:</b></p><div class="trik">'+s.trik.map(function(t){return '<div><b>'+t[0]+':</b> '+fm(t[1])+'</div>';}).join('')+'</div>';
+  }
+  if(s.sub) out+='<p class="intro"><b>'+fm(s.sub)+'</b></p>';
+  if(s.rules) out+='<div class="rules">'+s.rules.map(function(r,k){return rule(r,k+1,s.rules.length);}).join('')+'</div>';
+  if(s.table){
+    out+='<table><thead><tr><th>No</th><th>Lafaz</th><th>Contoh</th><th>Bab</th></tr></thead><tbody>'+s.table.map(function(r){
+      return '<tr><td>'+r[0]+'</td><td class="ar" dir="rtl" lang="ar">'+r[1]+'</td><td class="ar" dir="rtl" lang="ar">'+r[2]+'</td><td class="ar" dir="rtl" lang="ar">'+r[3]+'</td></tr>';
+    }).join('')+'</tbody></table>';
+  }
+  if(s.foot) out+='<p class="foot">'+fm(s.foot)+'</p>';
+  out+='</section></div>';
+});
+app.innerHTML=out; nav.innerHTML='<a href="#" data-p="0">🏠 Mulai</a>'+navh;
+
+/* ===== satu bagian per layar ===== */
+var pages=[document.getElementById("p0")].concat([].slice.call(app.querySelectorAll(":scope > .page")));
+var links=nav.querySelectorAll("a"), cur=0;
+var titles=["Mulai: Tahap Pertama"].concat(S.map(function(s){return s.no+" "+s.t;}));
+var prev=document.getElementById("prev"), next=document.getElementById("next");
+function go(i){
+  if(i<0||i>=pages.length) return;
+  if(document.body.classList.contains("view-kitab")) return;
+  cur=i;
+  pages.forEach(function(p,k){p.classList.toggle("active",k===i);});
+  links.forEach(function(a,k){a.classList.toggle("act",k===i);});
+  links[i].scrollIntoView({inline:"center",block:"nearest"});
+  document.getElementById("pgInfo").textContent="Halaman "+(i+1)+" dari "+pages.length;
+  document.getElementById("pgBar").style.width=((i+1)/pages.length*100)+"%";
+  document.getElementById("pgTitle").textContent=titles[i];
+  prev.disabled=(i===0); next.disabled=(i===pages.length-1);
+  window.scrollTo(0,0);
+  try{ history.replaceState(null,"","#h"+i); }catch(e){}
+}
+prev.addEventListener("click",function(){go(cur-1);});
+next.addEventListener("click",function(){go(cur+1);});
+nav.addEventListener("click",function(e){
+  var a=e.target.closest("a"); if(!a) return;
+  e.preventDefault(); go(parseInt(a.dataset.p,10));
+});
+document.addEventListener("keydown",function(e){
+  if(e.key==="ArrowRight") go(cur+1);
+  if(e.key==="ArrowLeft") go(cur-1);
+});
+var tx=null, ty=null;
+document.addEventListener("touchstart",function(e){tx=e.touches[0].clientX; ty=e.touches[0].clientY;},{passive:true});
+document.addEventListener("touchend",function(e){
+  if(tx===null) return;
+  var dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty; tx=null;
+  if(Math.abs(dx)>80 && Math.abs(dy)<50) go(dx<0?cur+1:cur-1);
+},{passive:true});
+var initHash=location.hash;
+var m=/^#h(\d+)$/.exec(initHash);
+go(m?Math.min(parseInt(m[1],10),pages.length-1):0);
+
+document.addEventListener("click",function(e){
+  var w=e.target.closest(".exwrap");
+  if(w) w.classList.toggle("show");
+});
+
+/* ===== Tab Kitab: teks Arab + mode Baca / Belajar / Tebak ===== */
+/* ROLES: kunci -> [nama, keluarga warna, bagian Materi] */
+var ROLES={
+ mubtada:["Mubtadā’","m","2.d"], khabar:["Khabar","m","2.e"],
+ fail:["Fā‘il","f","2.a"], naib:["Nā’ibul-Fā‘il","f","2.b"],
+ mbih:["Maf‘ūl Bih","o","2.c"], mlah:["Maf‘ūl Lah","o","3.b"], hal:["Ḥāl","o","3.e"],
+ zharaf:["Ẓaraf","p","3.d"], jar:["Jār-Majrūr","p","1.a"],
+ naat:["Na‘at","t","1.c"], athaf:["Ma‘ṭūf","t","3.j"],
+ mutlaq:["Maf‘ūl Muṭlaq","o","3.a"], mustatsna:["Mustaṡnā","o","","perhatikan lafaz إِلَّا di awal potongan ini."],
+ fiil:["Fi‘il","n","","lafaz ini kata kerja. Cari fā‘il atau nā’ibul-fā‘il-nya di sekitarnya."], harf:["Huruf / Adat","n","","lafaz ini bukan isim dan bukan fi‘il."],
+ ikana:["Isim Kāna","k","3.h"], kkana:["Khabar Kāna","k","3.h"], iinna:["Isim Inna","k","3.i"], kinna:["Khabar Inna","k","3.i"]
+};
+
+/* Penanda: «lafaz¦kunci¦bagian:aturan¦alasan» */
+var K=[
+ {f:1, t:"«(فَصْلٌ):¦mubtada¦2.e:9¦Lafaz فَصْلٌ di awal pembahasan = mubtadā’. Khabar-nya jār-majrūr setelahnya (فِي الِاسْتِنْجَاءِ).» «فِي الِاسْتِنْجَاءِ¦khabar¦2.e:9¦Mubtadā’ (فَصْلٌ) + jār-majrūr = khabar, karena setelah mubtadā’ tidak ada isim rafa‘ atau kalimat fi‘il.» «وَآدَابِ قَاضِي الْحَاجَةِ¦athaf¦3.j:1¦وَآدَابِ di-‘aṭaf-kan dengan wāwu pada الِاسْتِنْجَاءِ, jadi ikut jer. قَاضِي = muḍāf ilaih dari آدَابِ, الْحَاجَةِ = muḍāf ilaih dari قَاضِي.»"},
+ {t:"«(وَالِاسْتِنْجَاءُ)¦mubtada¦2.d¦Isim ma‘rifat di awal kalimat = mubtadā’. Khabar-nya وَاجِبٌ.» – «وَهُوَ¦mubtada¦2.d:2¦Ḍamīr munfaṣil maḥal rafa‘ = mubtadā’.» «مِنْ نَجَوْتُ¦khabar¦2.e:9¦Mubtadā’ (هُوَ) + jār-majrūr = khabar. Lafaz نَجَوْتُ الشَّيْءَ di sini dikutip (maḥkī), jadi dihukumi isim yang dijerkan مِنْ.» «الشَّيْءَ¦mbih¦2.c:3¦Fi‘il muta‘addī (نَجَوْتُ) + isim = maf‘ūl bih.» «أَيْ قَطَعْتُهُ،¦fiil¦¦أَيْ = huruf tafsir. قَطَعْتُ = fi‘il + fā‘il (tu), ḍamīr هُ = maf‘ūl bih.» «فَكَأَنَّ¦harf¦¦Fā’ + كَأَنَّ (saudara إِنَّ): menaṣabkan isim-nya dan merafa‘kan khabar-nya.» «الْمُسْتَنْجِيَ¦iinna¦3.i:1¦Isim mu‘rab setelah كَأَنَّ (saudara إِنَّ) = isim-nya, dibaca naṣab.» «يَقْطَعُ¦kinna¦3.i:6¦Kalimat fi‘il setelah isim كَأَنَّ = khabar-nya.» «بِهِ¦jar¦1.a¦Huruf jer بِـ + ḍamīr = jār-majrūr.» «الْأَذَى¦mbih¦2.c:3¦Fi‘il muta‘addī (يَقْطَعُ) + isim yang bukan isim fā‘il = maf‘ūl bih. Fā‘il-nya ḍamīr mustatir.» «عَنْ نَفْسِهِ¦jar¦1.a¦Huruf jer عَنْ + isim (نَفْسِ) = jār-majrūr; ḍamīr هِ = muḍāf ilaih.» – «(وَاجِبٌ¦khabar¦2.e:4¦Mubtadā’ ma‘rifat (وَالِاسْتِنْجَاءُ) + isim nakirah = khabar.» «مِنْ) خُرُوجِ (الْبَوْلِ¦jar¦1.a¦Huruf jer مِنْ + isim (خُرُوجِ) = jār-majrūr. الْبَوْلِ = muḍāf ilaih dari خُرُوجِ (iḍāfah 1.b:1).» «وَالْغَائِطِ)¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada الْبَوْلِ, jadi ikut dibaca jer.» «بِالْمَاءِ¦jar¦1.a¦Huruf jer بِـ + isim = jār-majrūr.» «أَوِ الْحَجَرِ¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan أَوْ pada الْمَاءِ, jadi ikut dibaca jer.» «وَمَا¦athaf¦3.j:1¦مَا (isim mauṣūl) di-‘aṭaf-kan dengan wāwu pada الْمَاءِ, maḥal-nya jer.» «فِي مَعْنَاهُ¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr; ḍamīr هُ = muḍāf ilaih.» «مِنْ كُلِّ جَامِدٍ¦jar¦1.a¦Huruf jer مِنْ + isim (كُلِّ) = jār-majrūr. جَامِدٍ = muḍāf ilaih dari كُلِّ (nakirah + nakirah, 1.b:2).» «طَاهِرٍ¦naat¦1.c:1¦Isim nakirah (جَامِدٍ) + isim nakirah isim ṣifat (طَاهِرٍ) = na‘at, ikut jer.» «قَالِعٍ¦naat¦1.c:1¦Na‘at kedua bagi جَامِدٍ (isim fā‘il, nakirah), ikut jer.» «غَيْرِ مُحْتَرَمٍ،¦naat¦1.c:1¦غَيْرِ = na‘at ketiga bagi جَامِدٍ, ikut jer. مُحْتَرَمٍ = muḍāf ilaih dari غَيْرِ.» (وَ) «لَكِنِ (الْأَفْضَلُ¦mubtada¦2.d:9¦Isim setelah لَكِنْ = mubtadā’. (لَكِنْ dibaca ringan, harakat kasrah karena bertemu sukun.)» «أَنْ يَسْتَنْجِيَ)¦khabar¦2.e:2¦Mubtadā’ + fi‘il yang diawali أَنْ = khabar.» «أَوَّلًا¦zharaf¦3.d:1¦Lafaz bermakna waktu (pertama kali) setelah fi‘il-nya = ẓaraf zamān.» «(بِالْأَحْجَارِ¦jar¦1.a¦Huruf jer بِـ + isim = jār-majrūr.» «ثُمَّ يُتْبِعَهَا)¦athaf¦3.j:2¦Fi‘il يُتْبِعَ di-‘aṭaf-kan dengan ثُمَّ pada يَسْتَنْجِيَ, jadi ikut naṣab. Ḍamīr هَا = maf‘ūl bih.» «ثَانِيًا¦zharaf¦3.d:1¦Lafaz bermakna waktu (kedua kalinya) setelah fi‘il-nya = ẓaraf zamān.» «(بِالْمَاءِ).¦jar¦1.a¦Huruf jer بِـ + isim = jār-majrūr.»"},
+ {t:"«وَالْوَاجِبُ¦mubtada¦2.d¦Isim ma‘rifat di awal kalimat = mubtadā’ (wāwu-nya isti’nāf, bukan ‘aṭaf).» «ثَلَاثُ مَسَحَاتٍ،¦khabar¦2.e:3¦Mubtadā’ + isim ‘adad = khabar. مَسَحَاتٍ = muḍāf ilaih dari ثَلَاثُ.» «وَلَوْ بِثَلَاثَةِ أَطْرَافِ حَجَرٍ¦jar¦1.a¦لَوْ lalu jār-majrūr بِثَلَاثَةِ (taqdirnya: وَلَوْ كَانَ الْمَسْحُ بِثَلَاثَةِ…). أَطْرَافِ = muḍāf ilaih dari ثَلَاثَةِ, حَجَرٍ = muḍāf ilaih dari أَطْرَافِ.» «وَاحِدٍ.¦naat¦1.c:1¦Isim nakirah (حَجَرٍ) + isim nakirah isim ṣifat (وَاحِدٍ) = na‘at.» «(وَيَجُوزُ¦fiil¦¦Fi‘il muḍāri‘ ma‘lūm (wāwu-nya isti’nāf). Fā‘il-nya adalah أَنْ يَقْتَصِرَ.» «أَنْ يَقْتَصِرَ)¦fail¦2.a:7¦Fi‘il ma‘lūm (يَجُوزُ) + fi‘il yang diawali أَنْ = fā‘il.» «الْمُسْتَنْجِي¦fail¦2.a:3¦Fi‘il lāzim (يَقْتَصِرَ) + isim ber-AL = fā‘il.» «(عَلَى الْمَاءِ¦jar¦1.a¦Huruf jer عَلَى + isim = jār-majrūr.» أَوْ «عَلَى ثَلَاثَةِ أَحْجَارٍ¦jar¦1.a¦Jār-majrūr عَلَى ثَلَاثَةِ, di-‘aṭaf-kan dengan أَوْ pada عَلَى الْمَاءِ. أَحْجَارٍ = muḍāf ilaih dari ثَلَاثَةِ.» «يُنَقَّى¦fiil¦¦Fi‘il majhūl; nā’ibul-fā‘il-nya الْمَحَلُّ. Kalimat ini menjadi sifat bagi أَحْجَارٍ.» «بِهِنَّ¦jar¦1.a¦Huruf jer بِـ + ḍamīr = jār-majrūr.» «الْمَحَلُّ)¦naib¦2.b:3¦Fi‘il majhūl (يُنَقَّى) + jār-majrūr (بِهِنَّ) + nā’ibul-fā‘il.» «إِنْ حَصَلَ¦fiil¦¦إِنْ = huruf syarat; حَصَلَ = fi‘il syarat (lāzim). Fā‘il-nya الْإِنْقَاءُ.» «الْإِنْقَاءُ¦fail¦2.a:3¦Fi‘il lāzim (حَصَلَ) + isim ber-AL = fā‘il.» «بِهَا،¦jar¦1.a¦Huruf jer بِـ + ḍamīr = jār-majrūr.» «وَإِلَّا¦harf¦¦Asalnya وَإِنْ لَا: إِنْ syarat + لَا nafi. Fi‘il syaratnya dibuang (وَإِنْ لَمْ يَحْصُلْ).» «زَادَ¦fiil¦¦Fi‘il jawab syarat (lāzim); fā‘il-nya ḍamīr mustatir (الْمُسْتَنْجِي).» «عَلَيْهَا¦jar¦1.a¦Huruf jer عَلَى + ḍamīr = jār-majrūr.» حَتَّى «يُنَقَّى.¦fiil¦¦Fi‘il majhūl, dinaṣabkan oleh حَتَّى (taqdīrī). Nā’ibul-fā‘il-nya ḍamīr mustatir (الْمَحَلُّ).» «وَيُسَنُّ¦fiil¦¦Fi‘il majhūl (wāwu-nya isti’nāf). Nā’ibul-fā‘il-nya التَّثْلِيثُ.» «بَعْدَ ذَلِكَ¦zharaf¦3.d:2¦Lafaz بَعْدَ selalu muḍāf, maka menjadi ẓaraf. ذَلِكَ = muḍāf ilaih.» «التَّثْلِيثُ.¦naib¦2.b:1¦Fi‘il majhūl (يُسَنُّ) + isim mużakkar = nā’ibul-fā‘il.» (فَإِذَا «أَرَادَ¦fiil¦¦Fi‘il syarat dari إِذَا (fi‘il mazīd, muta‘addī). Fā‘il-nya ḍamīr mustatir.» «الِاقْتِصَارَ¦mbih¦2.c:10¦Fi‘il mazīd satu (أَرَادَ) + isim = maf‘ūl bih.» «عَلَى أَحَدِهِمَا¦jar¦1.a¦Huruf jer عَلَى + isim (أَحَدِ) = jār-majrūr; ḍamīr هِمَا = muḍāf ilaih.» «فَالْمَاءُ¦mubtada¦2.d:1¦Isim ma‘rifat yang diawali fā’ = mubtadā’.» «أَفْضَلُ)¦khabar¦2.e:4¦Mubtadā’ ma‘rifat + isim nakirah = khabar. (أَفْضَلُ ghairu munṣarif, jadi tanpa tanwin.)» «لِأَنَّهُ¦iinna¦3.i:5¦Lām ta‘līl + أَنَّ. Ḍamīr هُ yang gandeng dengan أَنَّ = isim-nya.» «يُزِيلُ¦kinna¦3.i:6¦Kalimat fi‘il setelah أَنَّ dan isim-nya = khabar-nya.» «عَيْنَ النَّجَاسَةِ¦mbih¦2.c:3¦Fi‘il muta‘addī (يُزِيلُ) + isim = maf‘ūl bih. النَّجَاسَةِ = muḍāf ilaih.» «وَأَثَرَهَا.¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada عَيْنَ, jadi ikut naṣab. Ḍamīr هَا = muḍāf ilaih.»"},
+ {t:"«وَشَرْطُ إِجْزَاءِ الِاسْتِنْجَاءِ¦mubtada¦2.d¦Isim di awal kalimat = mubtadā’ (wāwu isti’nāf). إِجْزَاءِ = muḍāf ilaih dari شَرْطُ, الِاسْتِنْجَاءِ = muḍāf ilaih dari إِجْزَاءِ. Khabar-nya أَنْ لَا يَجِفَّ.» «بِالْحَجَرِ¦jar¦1.a¦Huruf jer بِـ + isim = jār-majrūr.» «أَنْ لَا يَجِفَّ¦khabar¦2.e:2¦Mubtadā’ + fi‘il yang diawali أَنْ = khabar.» «الْخَارِجُ¦fail¦2.a:3¦Fi‘il lāzim (يَجِفَّ) + isim ber-AL = fā‘il.» «النَّجِسُ،¦naat¦1.c:2¦Ma‘rifat (الْخَارِجُ) + ma‘rifat isim ṣifat (النَّجِسُ) = na‘at, ikut rafa‘.» «وَلَا يَنْتَقِلَ¦athaf¦3.j:2¦Fi‘il يَنْتَقِلَ di-‘aṭaf-kan pada يَجِفَّ, jadi ikut naṣab (masih bagian khabar).» «عَنْ مَحَلِّ خُرُوجِهِ،¦jar¦1.a¦Huruf jer عَنْ + isim (مَحَلِّ) = jār-majrūr. خُرُوجِ = muḍāf ilaih dari مَحَلِّ, ḍamīr هِ = muḍāf ilaih dari خُرُوجِ.» «وَلَا يَطْرَأَ¦athaf¦3.j:2¦Fi‘il يَطْرَأَ di-‘aṭaf-kan pada يَجِفَّ, jadi ikut naṣab (masih bagian khabar).» «عَلَيْهِ¦jar¦1.a¦Huruf jer عَلَى + ḍamīr = jār-majrūr.» «نَجِسٌ¦fail¦2.a:6¦Fi‘il ma‘lūm (يَطْرَأَ) + jār-majrūr (عَلَيْهِ) + fā‘il.» «آخَرُ¦naat¦1.c:1¦Nakirah (نَجِسٌ) + nakirah (آخَرُ) = na‘at, ikut rafa‘. Tanpa tanwin karena ghairu munṣarif (sifat berwazan أَفْعَل).» «أَجْنَبِيٌّ¦naat¦1.c:4¦Nakirah (نَجِسٌ) + nakirah isim nasab (أَجْنَبِيٌّ) = na‘at.» «عَنْهُ،¦jar¦1.a¦Huruf jer عَنْ + ḍamīr = jār-majrūr.» «فَإِنِ انْتَفَى¦fiil¦¦إِنْ = huruf syarat; انْتَفَى = fi‘il syarat (lāzim). Fā‘il-nya شَرْطٌ.» «شَرْطٌ¦fail¦2.a:1¦Fi‘il ma‘lūm mużakkar (انْتَفَى) + isim mużakkar = fā‘il.» «مِنْ ذَلِكَ¦jar¦1.a¦Huruf jer مِنْ + isim isyārah = jār-majrūr.» «تَعَيَّنَ¦fiil¦¦Fi‘il jawab syarat (lāzim). Fā‘il-nya الْمَاءُ.» «الْمَاءُ.¦fail¦2.a:3¦Fi‘il lāzim (تَعَيَّنَ) + isim ber-AL = fā‘il.»"},
+ {t:"«(وَيَجْتَنِبُ)¦fiil¦¦Fi‘il muḍāri‘ ma‘lūm, muta‘addī. Fā‘il-nya قَاضِي الْحَاجَةِ, maf‘ūl bih-nya اسْتِقْبَالَ.» «وُجُوبًا¦mutlaq¦3.a:2¦Maṣdar + nakirah + naṣab (MANANA) = maf‘ūl muṭlaq. Maksudnya: اجْتِنَابًا وَاجِبًا.» «قَاضِي الْحَاجَةِ¦fail¦2.a:1¦Fi‘il ma‘lūm mużakkar (يَجْتَنِبُ) + isim mużakkar = fā‘il. الْحَاجَةِ = muḍāf ilaih.» «(اسْتِقْبَالَ الْقِبْلَةِ)¦mbih¦2.c:3¦Fi‘il muta‘addī (يَجْتَنِبُ) + isim yang bukan isim fā‘il = maf‘ūl bih. الْقِبْلَةِ = muḍāf ilaih.» «الْآنَ،¦zharaf¦3.d:1¦Isim zamān yang terletak setelah fi‘il-nya = ẓaraf.» «وَهِيَ¦mubtada¦2.d:2¦Ḍamīr munfaṣil maḥal rafa‘ = mubtadā’.» «الْكَعْبَةُ،¦khabar¦2.e¦Isim yang bisa dibaca rafa‘ setelah mubtadā’ = khabar.» «(وَاسْتِدْبَارَهَا¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada اسْتِقْبَالَ, jadi ikut naṣab. Ḍamīr هَا = muḍāf ilaih.» «فِي الصَّحْرَاءِ)¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «إِنْ لَمْ يَكُنْ¦fiil¦¦إِنْ syarat + لَمْ. يَكُنْ = fi‘il nāqiṣ (majzūm). Khabar-nya بَيْنَهُ (didahulukan), isim-nya سَاتِرٌ.» «بَيْنَهُ¦kkana¦3.h:3¦Ẓaraf setelah كَانَ dan saudaranya = khabar-nya (khabar muqaddam). Ḍamīr هُ = muḍāf ilaih.» «وَبَيْنَ الْقِبْلَةِ¦athaf¦3.j:1¦بَيْنَ kedua di-‘aṭaf-kan dengan wāwu pada بَيْنَ pertama. الْقِبْلَةِ = muḍāf ilaih.» «سَاتِرٌ،¦ikana¦3.h:3¦Khabar يَكُنْ sudah di depan (ẓaraf), jadi isim nakirah di belakangnya = isim-nya (isim muakhkhar).» أَوْ «كَانَ¦fiil¦¦Fi‘il nāqiṣ. Isim-nya ḍamīr mustatir (السَّاتِرُ), khabar-nya dibuang karena sudah dipahami.» «وَلَمْ يَبْلُغْ¦fiil¦¦لَمْ + fi‘il muḍāri‘ majzūm (muta‘addī). Fā‘il-nya ḍamīr mustatir (السَّاتِرُ).» «ثُلُثَيْ ذِرَاعٍ،¦mbih¦2.c:3¦Fi‘il muta‘addī (يَبْلُغْ) + isim = maf‘ūl bih (naṣab dengan yā’ karena muṡannā). ذِرَاعٍ = muḍāf ilaih.» أَوْ «بَلَغَهُمَا¦fiil¦¦Fi‘il māḍī muta‘addī; fā‘il-nya ḍamīr mustatir (السَّاتِرُ), ḍamīr هُمَا = maf‘ūl bih.» «وَبَعُدَ¦athaf¦3.j:2¦Fi‘il بَعُدَ di-‘aṭaf-kan dengan wāwu pada بَلَغَ.» «عَنْهُ¦jar¦1.a¦Huruf jer عَنْ + ḍamīr = jār-majrūr.» «أَكْثَرَ¦mutlaq¦3.a¦Sifat bagi maṣdar yang dibuang (asalnya: بُعْدًا أَكْثَرَ), maka menjadi maf‘ūl muṭlaq.» «مِنْ ثَلَاثَةِ أَذْرُعٍ¦jar¦1.a¦Huruf jer مِنْ + isim (ثَلَاثَةِ) = jār-majrūr. أَذْرُعٍ = muḍāf ilaih.» «بِذِرَاعِ الْآدَمِيِّ،¦jar¦1.a¦Huruf jer بِـ + isim (ذِرَاعِ) = jār-majrūr. الْآدَمِيِّ = muḍāf ilaih.» كَمَا «قَالَ¦fiil¦¦Fi‘il māḍī ma‘lūm. Fā‘il-nya بَعْضُهُمْ.» «بَعْضُهُمْ.¦fail¦2.a:1¦Fi‘il ma‘lūm mużakkar (قَالَ) + isim mużakkar = fā‘il. Ḍamīr هُمْ = muḍāf ilaih.» «وَالْبُنْيَانُ¦mubtada¦2.d¦Isim ma‘rifat di awal kalimat = mubtadā’ (wāwu isti’nāf).» «فِي هَذَا¦jar¦1.a¦Huruf jer فِي + isim isyārah = jār-majrūr.» «كَالصَّحْرَاءِ¦khabar¦2.e:9¦Mubtadā’ (الْبُنْيَانُ) + jār-majrūr = khabar, karena tidak ada isim rafa‘ atau kalimat fi‘il setelahnya.» «بِالشَّرْطِ¦jar¦1.a¦Huruf jer بِـ + isim = jār-majrūr.» «الْمَذْكُورِ،¦naat¦1.c:2¦Ma‘rifat (الشَّرْطِ) + ma‘rifat isim ṣifat (الْمَذْكُورِ) = na‘at, ikut jer.» «إِلَّا الْبِنَاءَ¦mustatsna¦¦Isim setelah إِلَّا dalam kalimat sempurna dan positif = mustaṡnā, dibaca naṣab.» «الْمُعَدَّ¦naat¦1.c:2¦Ma‘rifat (الْبِنَاءَ) + ma‘rifat isim ṣifat (الْمُعَدَّ) = na‘at, ikut naṣab.» «لِقَضَاءِ الْحَاجَةِ،¦jar¦1.a¦Huruf jer لِـ + isim (قَضَاءِ) = jār-majrūr. الْحَاجَةِ = muḍāf ilaih.» «فَلَا حُرْمَةَ¦iinna¦3.i:1¦لَا nāfiyah lil-jinsi beramal seperti إِنَّ; isim nakirah setelahnya = isim-nya (mabnī fatḥah).» «فِيهِ¦kinna¦3.i:4¦Jār-majrūr setelah isim لَا, dan setelahnya tidak ada isim rafa‘ = khabar-nya.» «مُطْلَقًا.¦hal¦3.e:1¦Isim ṣifat + nakirah + naṣab (SINANA) setelah jumlah = ḥāl.» «وَخَرَجَ¦fiil¦¦Fi‘il māḍī lāzim (wāwu isti’nāf). Fā‘il-nya مَا.» «بِقَوْلِنَا¦jar¦1.a¦Huruf jer بِـ + isim (قَوْلِ) = jār-majrūr. Ḍamīr نَا = muḍāf ilaih.» «“الْآنَ”¦mbih¦2.c¦Lafaz yang dikutip (maḥkī) setelah maṣdar قَوْل = maf‘ūl bih-nya.» «مَا¦fail¦2.a:8¦Fi‘il ma‘lūm (خَرَجَ) + isim mauṣūl (مَا) = fā‘il.» «كَانَ¦fiil¦¦Fi‘il nāqiṣ. Isim-nya ḍamīr mustatir (kembali ke مَا), khabar-nya قِبْلَةً.» «قِبْلَةً¦kkana¦3.h:2¦Isim nakirah setelah كَانَ = khabar-nya, dibaca naṣab.» «أَوَّلًا¦zharaf¦3.d:1¦Lafaz bermakna waktu (dahulu) = ẓaraf zamān.» «كَبَيْتِ الْمَقْدِسِ،¦jar¦1.a¦Huruf jer كَـ + isim (بَيْتِ) = jār-majrūr. الْمَقْدِسِ = muḍāf ilaih.» «فَاسْتِقْبَالُهُ¦mubtada¦2.d:1¦Isim ma‘rifat (di-iḍāfah-kan pada ḍamīr) yang diawali fā’ = mubtadā’.» «وَاسْتِدْبَارُهُ¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada اسْتِقْبَالُ, jadi ikut rafa‘.» «مَكْرُوهٌ.¦khabar¦2.e:4¦Mubtadā’ + isim nakirah = khabar.»"},
+ {t:"«(وَيَجْتَنِبُ)¦fiil¦¦Fi‘il muḍāri‘ ma‘lūm, muta‘addī. Fā‘il-nya قَاضِي الْحَاجَةِ, maf‘ūl bih-nya الْبَوْلَ.» «أَدَبًا¦mlah¦3.b:2¦Isim naṣab yang menjelaskan alasan pekerjaan (menjauhi karena adab) = maf‘ūl lah.» «قَاضِي الْحَاجَةِ¦fail¦2.a:1¦Fi‘il ma‘lūm mużakkar (يَجْتَنِبُ) + isim mużakkar = fā‘il. الْحَاجَةِ = muḍāf ilaih.» «(الْبَوْلَ)¦mbih¦2.c:3¦Fi‘il muta‘addī (يَجْتَنِبُ) + isim yang bukan isim fā‘il = maf‘ūl bih.» «وَالْغَائِطَ¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada الْبَوْلَ, jadi ikut naṣab.» «(فِي الْمَاءِ¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «الرَّاكِدِ).¦naat¦1.c:2¦Ma‘rifat (الْمَاءِ) + ma‘rifat isim ṣifat (الرَّاكِدِ) = na‘at, ikut jer.» «أَمَّا الْجَارِي¦mubtada¦2.d¦Isim ma‘rifat setelah أَمَّا = mubtadā’. Khabar-nya kalimat فَيُكْرَهُ…» «فَيُكْرَهُ¦khabar¦2.e:6¦Fā’ jawab أَمَّا + kalimat fi‘il = khabar bagi الْجَارِي.» «فِيهِ¦jar¦1.a¦Huruf jer فِي + ḍamīr = jār-majrūr.» «الْقَلِيلُ¦naib¦2.b:3¦Fi‘il majhūl (يُكْرَهُ) + jār-majrūr (فِيهِ) + nā’ibul-fā‘il.» «مِنْهُ¦jar¦1.a¦Huruf jer مِنْ + ḍamīr = jār-majrūr.» «دُونَ الْكَثِيرِ،¦zharaf¦3.d:2¦Lafaz دُونَ selalu muḍāf, maka menjadi ẓaraf. الْكَثِيرِ = muḍāf ilaih.» «لَكِنِ الْأَوْلَى¦mubtada¦2.d:9¦Isim setelah لَكِنْ = mubtadā’.» «اجْتِنَابُهُ.¦khabar¦2.e¦Isim yang bisa dibaca rafa‘ setelah mubtadā’ = khabar. Ḍamīr هُ = muḍāf ilaih.» «وَبَحَثَ¦fiil¦¦Fi‘il māḍī ma‘lūm, muta‘addī. Fā‘il-nya النَّوَوِيُّ, maf‘ūl bih-nya تَحْرِيمَهُ.» «النَّوَوِيُّ¦fail¦2.a:1¦Fi‘il ma‘lūm mużakkar (بَحَثَ) + isim mużakkar = fā‘il.» «تَحْرِيمَهُ¦mbih¦2.c:3¦Fi‘il muta‘addī (بَحَثَ) + isim = maf‘ūl bih. Ḍamīr هُ = muḍāf ilaih.» «فِي الْقَلِيلِ¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «جَارِيًا¦kkana¦3.h:8¦Susunan seperti (رَجُلًا كَانَ أَوِ امْرَأَةً): khabar كَانَ yang didahulukan, dibaca naṣab.» «كَانَ¦fiil¦¦Fi‘il nāqiṣ. Khabar-nya جَارِيًا (didahulukan), isim-nya ḍamīr mustatir (الْمَاءُ).» أَوْ «رَاكِدًا؛¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan أَوْ pada جَارِيًا, jadi ikut naṣab.» (وَ) «يَجْتَنِبُ¦fiil¦¦Fi‘il muḍāri‘ ma‘lūm, muta‘addī. Fā‘il-nya ḍamīr mustatir (قَاضِي الْحَاجَةِ).» «أَيْضًا¦mutlaq¦3.a:2¦Maṣdar (dari آضَ) + nakirah + naṣab (MANANA) = maf‘ūl muṭlaq.» «الْبَوْلَ¦mbih¦2.c:3¦Fi‘il muta‘addī (يَجْتَنِبُ) + isim = maf‘ūl bih.» «وَالْغَائِطَ¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada الْبَوْلَ, jadi ikut naṣab.» «(تَحْتَ الشَّجَرَةِ¦zharaf¦3.d:2¦Lafaz تَحْتَ selalu muḍāf, maka menjadi ẓaraf. الشَّجَرَةِ = muḍāf ilaih.» «الْمُثْمِرَةِ)¦naat¦1.c:2¦Ma‘rifat (الشَّجَرَةِ) + ma‘rifat isim ṣifat (الْمُثْمِرَةِ) = na‘at, ikut jer.» «وَقْتَ الثَّمَرَةِ¦zharaf¦3.d:5¦Lafaz وَقْتَ jika muḍāf menjadi ẓaraf. الثَّمَرَةِ = muḍāf ilaih.» «وَغَيْرِهَا؛¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada الثَّمَرَةِ, jadi ikut jer (maksudnya: waktu berbuah dan selainnya).» (وَ) «يَجْتَنِبُ¦fiil¦¦Fi‘il muḍāri‘ ma‘lūm. Fā‘il-nya ḍamīr mustatir (قَاضِي الْحَاجَةِ).» «مِمَّا¦jar¦1.a¦Huruf jer مِنْ + isim mauṣūl (مَا) = jār-majrūr.» «ذُكِرَ¦fiil¦¦Fi‘il majhūl, menjadi ṣilah bagi مَا. Nā’ibul-fā‘il-nya ḍamīr mustatir.» «(فِي الطَّرِيقِ)¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «الْمَسْلُوكِ¦naat¦1.c:2¦Ma‘rifat (الطَّرِيقِ) + ma‘rifat isim ṣifat (الْمَسْلُوكِ) = na‘at, ikut jer.» «لِلنَّاسِ¦jar¦1.a¦Huruf jer لِـ + isim = jār-majrūr.» (وَ) «فِي مَوْضِعِ (الظِّلِّ)¦jar¦1.a¦Huruf jer فِي + isim (مَوْضِعِ) = jār-majrūr. الظِّلِّ = muḍāf ilaih.» «صَيْفًا¦zharaf¦3.d:3¦Termasuk lafaz yang biasa menjadi ẓaraf (يَوْمًا، لَيْلًا، صَيْفًا، شِتَاءً…).» «وَفِي مَوْضِعِ الشَّمْسِ¦jar¦1.a¦Jār-majrūr فِي مَوْضِعِ, di-‘aṭaf-kan dengan wāwu pada فِي مَوْضِعِ الظِّلِّ. الشَّمْسِ = muḍāf ilaih.» «شِتَاءً¦zharaf¦3.d:3¦Termasuk lafaz yang biasa menjadi ẓaraf (يَوْمًا، لَيْلًا، صَيْفًا، شِتَاءً…).» (وَ) «فِي (الثُّقْبِ)¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «فِي الْأَرْضِ¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «وَهُوَ¦mubtada¦2.d:2¦Ḍamīr munfaṣil maḥal rafa‘ = mubtadā’.» «النَّازِلُ¦khabar¦2.e¦Isim yang bisa dibaca rafa‘ setelah mubtadā’ = khabar.» «الْمُسْتَدِيرُ،¦naat¦1.c:2¦Ma‘rifat (النَّازِلُ) + ma‘rifat isim ṣifat (الْمُسْتَدِيرُ) = na‘at, ikut rafa‘.» «وَلَفْظُ الثُّقْبِ¦mubtada¦2.d¦Isim di awal kalimat = mubtadā’ (wāwu isti’nāf). الثُّقْبِ = muḍāf ilaih. Khabar-nya سَاقِطٌ.» «سَاقِطٌ¦khabar¦2.e:4¦Mubtadā’ + isim nakirah = khabar.» «فِي بَعْضِ نُسَخِ الْمَتْنِ؛¦jar¦1.a¦Huruf jer فِي + isim (بَعْضِ) = jār-majrūr. نُسَخِ = muḍāf ilaih dari بَعْضِ, الْمَتْنِ = muḍāf ilaih dari نُسَخِ.» (وَلَا «يَتَكَلَّمُ)¦fiil¦¦Fi‘il muḍāri‘ ma‘lūm, lāzim (didahului لَا nafi). Fā‘il-nya قَاضِي الْحَاجَةِ.» «أَدَبًا¦mlah¦3.b:2¦Isim naṣab yang menjelaskan alasan pekerjaan = maf‘ūl lah.» «لِغَيْرِ ضَرُورَةٍ¦jar¦1.a¦Huruf jer لِـ + isim (غَيْرِ) = jār-majrūr. ضَرُورَةٍ = muḍāf ilaih.» «قَاضِي الْحَاجَةِ¦fail¦2.a:1¦Fi‘il ma‘lūm mużakkar (يَتَكَلَّمُ) + isim mużakkar = fā‘il. الْحَاجَةِ = muḍāf ilaih.» «(عَلَى الْبَوْلِ¦jar¦1.a¦Huruf jer عَلَى + isim = jār-majrūr.» «وَالْغَائِطِ)،¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada الْبَوْلِ, jadi ikut jer.» «فَإِنْ دَعَتْ¦fiil¦¦إِنْ = huruf syarat; دَعَتْ = fi‘il syarat (muannaṡ). Fā‘il-nya ضَرُورَةٌ.» «ضَرُورَةٌ¦fail¦2.a:2¦Fi‘il ma‘lūm muannaṡ (دَعَتْ) + isim muannaṡ = fā‘il.» «إِلَى الْكَلَامِ¦jar¦1.a¦Huruf jer إِلَى + isim = jār-majrūr.» «كَمَنْ¦jar¦1.a¦Huruf jer كَـ + isim mauṣūl (مَنْ) = jār-majrūr.» «رَأَى¦fiil¦¦Fi‘il māḍī muta‘addī, menjadi ṣilah bagi مَنْ. Fā‘il-nya ḍamīr mustatir.» «حَيَّةً¦mbih¦2.c:1¦رَأَى termasuk lafaz muta‘addī, maka حَيَّةً = maf‘ūl bih.» «تَقْصِدُ¦naat¦1.c¦Kalimat fi‘il setelah isim nakirah (حَيَّةً) = na‘at (sifat) baginya.» «إِنْسَانًا¦mbih¦2.c:3¦Fi‘il muta‘addī (تَقْصِدُ) + isim = maf‘ūl bih.» «لَمْ يُكْرَهِ¦fiil¦¦لَمْ + fi‘il majhūl (majzūm, kasrah karena bertemu sukun). Jawab syarat; nā’ibul-fā‘il-nya الْكَلَامُ.» «الْكَلَامُ¦naib¦2.b:1¦Fi‘il majhūl (يُكْرَهِ) + isim mużakkar = nā’ibul-fā‘il.» «حِينَئِذٍ؛¦zharaf¦3.d:1¦Isim zamān yang terletak setelah fi‘il-nya = ẓaraf.» «(وَلَا يَسْتَقْبِلُ¦fiil¦¦لَا nafi + fi‘il muḍāri‘ ma‘lūm, muta‘addī. Maf‘ūl bih-nya الشَّمْسَ.» «الشَّمْسَ¦mbih¦2.c:3¦Fi‘il muta‘addī (يَسْتَقْبِلُ) + isim = maf‘ūl bih.» «وَالْقَمَرَ¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada الشَّمْسَ, jadi ikut naṣab.» «وَلَا يَسْتَدْبِرُهُمَا)¦athaf¦3.j:2¦Fi‘il يَسْتَدْبِرُ di-‘aṭaf-kan pada يَسْتَقْبِلُ. Ḍamīr هُمَا = maf‘ūl bih.» «أَيْ يُكْرَهُ¦fiil¦¦أَيْ = huruf tafsir; يُكْرَهُ = fi‘il majhūl. Nā’ibul-fā‘il-nya ذَلِكَ.» «لَهُ¦jar¦1.a¦Huruf jer لِـ + ḍamīr = jār-majrūr.» «ذَلِكَ¦naib¦2.b:3¦Fi‘il majhūl (يُكْرَهُ) + jār-majrūr (لَهُ) + nā’ibul-fā‘il.» «حَالَ قَضَاءِ حَاجَتِهِ.¦zharaf¦3.d:5¦Lafaz حَالَ jika muḍāf menjadi ẓaraf. قَضَاءِ = muḍāf ilaih dari حَالَ, حَاجَتِ = muḍāf ilaih dari قَضَاءِ, ḍamīr هِ = muḍāf ilaih dari حَاجَةِ.» «لَكِنِ النَّوَوِيُّ¦mubtada¦2.d:9¦Isim setelah لَكِنْ = mubtadā’. Khabar-nya قَالَ.» «فِي الرَّوْضَةِ¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «وَشَرْحِ الْمُهَذَّبِ¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada الرَّوْضَةِ, jadi ikut jer. الْمُهَذَّبِ = muḍāf ilaih.» «قَالَ:¦khabar¦2.e:6¦Mubtadā’ (النَّوَوِيُّ) + fi‘il = khabar.» «“إِنَّ اسْتِدْبَارَهُمَا¦iinna¦3.i:1¦Isim mu‘rab setelah إِنَّ = isim-nya, dibaca naṣab. Ḍamīr هُمَا = muḍāf ilaih.» «لَيْسَ¦kinna¦3.i:6¦Kalimat fi‘il (لَيْسَ…) setelah isim إِنَّ = khabar-nya.» «بِمَكْرُوهٍ”.¦kkana¦3.h:11¦Saudara كَانَ: لَيْسَ, khabar-nya kebanyakan jār-majrūr dengan huruf jer بِـ.» «وَقَالَ¦fiil¦¦Fi‘il māḍī ma‘lūm (wāwu isti’nāf). Fā‘il-nya ḍamīr mustatir (النَّوَوِيُّ).» «فِي شَرْحِ الْوَسِيطِ:¦jar¦1.a¦Huruf jer فِي + isim (شَرْحِ) = jār-majrūr. الْوَسِيطِ = muḍāf ilaih.» «“إِنَّ تَرْكَ اسْتِقْبَالِهِمَا¦iinna¦3.i:1¦Isim mu‘rab setelah إِنَّ = isim-nya. اسْتِقْبَالِ = muḍāf ilaih dari تَرْكَ, هِمَا = muḍāf ilaih dari اسْتِقْبَالِ.» «وَاسْتِدْبَارِهِمَا¦athaf¦3.j:1¦Di-‘aṭaf-kan dengan wāwu pada اسْتِقْبَالِ, jadi ikut jer.» «سَوَاءٌ”،¦kinna¦3.i:2¦Isim yang dibaca rafa‘ setelah isim إِنَّ = khabar-nya.» أَيْ «فَيَكُونُ¦fiil¦¦Fā’ + fi‘il nāqiṣ. Isim-nya ḍamīr mustatir (التَّرْكُ), khabar-nya مُبَاحًا.» «مُبَاحًا.¦kkana¦3.h:2¦Isim nakirah naṣab setelah كَانَ = khabar-nya.» «وَقَالَ¦fiil¦¦Fi‘il māḍī ma‘lūm (wāwu isti’nāf). Fā‘il-nya ḍamīr mustatir (النَّوَوِيُّ).» «فِي التَّحْقِيقِ:¦jar¦1.a¦Huruf jer فِي + isim = jār-majrūr.» «“إِنَّ كَرَاهَةَ اسْتِقْبَالِهِمَا¦iinna¦3.i:1¦Isim mu‘rab setelah إِنَّ = isim-nya. اسْتِقْبَالِ = muḍāf ilaih dari كَرَاهَةَ, هِمَا = muḍāf ilaih dari اسْتِقْبَالِ.» «لَا أَصْلَ¦iinna¦3.i:1¦لَا nāfiyah lil-jinsi beramal seperti إِنَّ; isim nakirah setelahnya = isim-nya (mabnī fatḥah).» «لَهَا”.¦kinna¦3.i:4¦Jār-majrūr setelah isim لَا = khabar-nya. Seluruh jumlah لَا أَصْلَ لَهَا menjadi khabar إِنَّ.» «وَقَوْلُهُ:¦mubtada¦2.d¦Isim di awal kalimat = mubtadā’ (wāwu isti’nāf). Ḍamīr هُ = muḍāf ilaih. Khabar-nya سَاقِطٌ.» «وَلَا يَسْتَقْبِلُ¦fiil¦¦Ini kutipan matan (maḥkī), bukan kalimat baru. Kutipan ini menjelaskan isi قَوْلُهُ.» «إِلَخْ،¦harf¦¦Singkatan dari إِلَى آخِرِهِ (sampai akhir).» «سَاقِطٌ¦khabar¦2.e:4¦Mubtadā’ (قَوْلُهُ) + isim nakirah = khabar.» «فِي بَعْضِ نُسَخِ الْمَتْنِ.¦jar¦1.a¦Huruf jer فِي + isim (بَعْضِ) = jār-majrūr. نُسَخِ = muḍāf ilaih dari بَعْضِ, الْمَتْنِ = muḍāf ilaih dari نُسَخِ.»"}
+];
+
+/* ---- ubah penanda menjadi HTML ---- */
+var AN=[];
+function stripMarks(s){
+  var re=/«([^«»]*)¦[a-z]+¦[^¦»]*¦[^¦»]*»/, t=s;
+  while(re.test(t)) t=t.replace(re,"$1");
+  return t;
+}
+function parseP(src){
+  var depth=0;
+  function txt(s){
+    var out="", run="", cur=null;
+    for(var i=0;i<s.length;i++){
+      var c=s.charAt(i);
+      if(c==="(") depth++;
+      var f=depth>0;
+      if(cur!==null && f!==cur){ out+= cur ? '<span class="matn">'+run+'</span>' : run; run=""; }
+      cur=f; run+=c;
+      if(c===")" && depth>0) depth--;
+    }
+    if(cur!==null) out+= cur ? '<span class="matn">'+run+'</span>' : run;
+    return out;
+  }
+  function parse(s){
+    var html="", buf="", i=0;
+    while(i<s.length){
+      var c=s.charAt(i);
+      if(c==="«"){
+        html+=txt(buf); buf="";
+        var d=1, j=i+1;
+        while(j<s.length && d>0){ var ch=s.charAt(j); if(ch==="«") d++; else if(ch==="»") d--; j++; }
+        var body=s.slice(i+1,j-1);
+        var p3=body.lastIndexOf("¦"), p2=body.lastIndexOf("¦",p3-1), p1=body.lastIndexOf("¦",p2-1);
+        var text=body.slice(0,p1), key=body.slice(p1+1,p2), ref=body.slice(p2+1,p3), why=body.slice(p3+1);
+        var id=AN.length;
+        AN.push({id:id,text:stripMarks(text),key:key,ref:ref,why:why,done:false,gave:false,hint:false,wrong:[],score:0,opts:null});
+        html+='<span class="ann fam-'+ROLES[key][1]+'" data-a="'+id+'">'+parse(text)+'</span>';
+        i=j;
+      } else { buf+=c; i++; }
+    }
+    return html+txt(buf);
+  }
+  return parse(src);
+}
+var kHtml=K.map(function(p){ return '<p'+(p.f?' class="kfasl"':'')+'>'+parseP(p.t)+'</p>'; }).join("");
+
+/* ---- kerangka tampilan ---- */
+var FAMS=[["m","Mubtadā’ · Khabar"],["f","Fā‘il · Nā’ibul-Fā‘il"],["o","Maf‘ūl · Ḥāl"],["p","Ẓaraf · Jār-Majrūr"],["t","Na‘at · Ma‘ṭūf"],["k","Kāna · Inna"],["n","Fi‘il · Huruf"]];
+var MODE_NOTE={
+ baca:'Tulisan <b>tebal</b> dalam kurung = <b>matan</b>. Tulisan biasa = penjelasan (syarah). Tombol <b>Harakat</b> menampilkan atau menyembunyikan harakat.',
+ belajar:'💡 Ketuk lafaz yang <b>berwarna</b> untuk melihat kedudukannya, alasannya, dan aturannya di tab Materi.',
+ tebak:'🎮 Ketuk lafaz yang <b>bergaris titik-titik</b>, lalu tebak kedudukannya. Jawaban yang benar akan berwarna.'
+};
+var kRoot=document.getElementById("kitab"), kMode="baca", actId=-1, kScroll=0;
+kRoot.setAttribute("data-mode","baca");
+kRoot.innerHTML=
+ '<div class="kcard">'+
+ '<div class="khead"><h2>Teks Kitab<small>Fatḥul Qarīb: fasal istinjā’ dan adab qāḍil-ḥājah</small></h2>'+
+ '<div class="ksize"><button type="button" id="kMinus" aria-label="Perkecil huruf">A−</button><button type="button" id="kPlus" aria-label="Perbesar huruf">A+</button><button type="button" id="kHar" aria-pressed="false">Harakat</button></div></div>'+
+ '<div class="kmodes" id="kmodes"><button type="button" data-m="baca" class="on">📖 Baca</button><button type="button" data-m="belajar">💡 Belajar</button><button type="button" data-m="tebak">🎮 Tebak</button></div>'+
+ '<p class="knote" id="knote"></p>'+
+ '<div class="kstat" id="kstat"></div>'+
+ '<div class="krec" id="krec"><label for="krPar">Latihan baca</label><select id="krPar"></select><button type="button" class="mic" id="krMic">🎤 Mulai baca</button><button type="button" class="rst" id="krRst" hidden>Hapus hasil</button><p class="kst" id="krSt">Pilih paragraf, tekan 🎤, baca keras-keras, lalu tekan Selesai.</p></div>'+
+ '<div class="krout" id="krOut"></div>'+
+ '<div class="kleg" id="kleg">'+'<span class="klt">Arti warna:</span>'+FAMS.map(function(f){return '<span class="kdot fam-'+f[0]+'">'+f[1]+'</span>';}).join("")+'</div>'+
+ '<div class="ktext" id="ktext" lang="ar">'+kHtml+'</div></div>'+
+ '<div class="ksheet" id="ksheet" role="dialog" aria-live="polite"></div>';
+
+var kBox=document.getElementById("ktext"), kSheet=document.getElementById("ksheet"), kSize=2.1;
+function kSet(v){ kSize=Math.max(1.3,Math.min(3.6,v)); kBox.style.setProperty("--ks",kSize.toFixed(2)+"rem"); }
+document.getElementById("kMinus").addEventListener("click",function(){kSet(kSize-0.2);});
+document.getElementById("kPlus").addEventListener("click",function(){kSet(kSize+0.2);});
+var HAR=false, HRE=/[\u064B-\u0652\u0670]/g, kHar=document.getElementById("kHar");
+function applyHar(){
+  var w=document.createTreeWalker(kBox,NodeFilter.SHOW_TEXT), n;
+  while((n=w.nextNode())){ if(n._o===undefined) n._o=n.data; n.data=HAR?n._o:n._o.replace(HRE,""); }
+  kHar.classList.toggle("on",HAR); kHar.setAttribute("aria-pressed",HAR?"true":"false");
+  kHar.textContent=HAR?"Harakat ✓":"Harakat";
+}
+kHar.addEventListener("click",function(){ HAR=!HAR; applyHar(); if(actId>-1 && AN[actId]) showSheet(AN[actId]); });
+applyHar();
+
+/* ---- bantuan ---- */
+function annEl(id){ return kRoot.querySelector('.ann[data-a="'+id+'"]'); }
+function answered(a){ return a.done||a.gave; }
+function secTitle(no){ for(var i=0;i<S.length;i++){ if(S[i].no===no) return S[i].no+" "+S[i].t; } return no; }
+function rchip(k){ return '<span class="rchip fam-'+ROLES[k][1]+'">'+ROLES[k][0]+'</span>'; }
+function allDone(){ return AN.every(answered); }
+function totalScore(){ var s=0; AN.forEach(function(a){ if(answered(a)) s+=a.score; }); return s; }
+function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function makeOpts(a){
+  var keys=Object.keys(ROLES).filter(function(k){return k!==a.key;});
+  var same=shuffle(keys.filter(function(k){return ROLES[k][1]===ROLES[a.key][1];}));
+  var other=shuffle(keys.filter(function(k){return ROLES[k][1]!==ROLES[a.key][1];}));
+  var pick=same.slice(0,1).concat(other).slice(0,3);
+  return shuffle([a.key].concat(pick));
+}
+
+function stat(){
+  var box=document.getElementById("kstat"), n=0;
+  AN.forEach(function(a){ if(answered(a)) n++; });
+  if(kMode==="tebak"){
+    box.innerHTML='<div class="kprog"><div class="kpt"><span>⭐ <b>'+totalScore()+'</b> poin</span><span>✅ <b>'+n+'</b> dari '+AN.length+' terjawab</span></div><div class="kbar"><i style="width:'+(n/AN.length*100)+'%"></i></div></div><button type="button" id="kReset">🔄 Ulang</button><button type="button" id="kBoard">🏆 Papan Skor</button>';
+    document.getElementById("kReset").addEventListener("click",resetGame);
+    document.getElementById("kBoard").addEventListener("click",showBoard);
+    box.style.display="flex";
+  } else if(kMode==="belajar"){
+    box.innerHTML='<div class="kprog"><div class="kpt"><span>Ada <b>'+AN.length+'</b> lafaz berwarna yang bisa diketuk</span></div></div>';
+    box.style.display="flex";
+  } else { box.innerHTML=""; box.style.display="none"; }
+}
+
+function setMode(m){
+  kMode=m; kRoot.setAttribute("data-mode",m);
+  [].forEach.call(document.querySelectorAll("#kmodes button"),function(b){ b.classList.toggle("on",b.dataset.m===m); });
+  document.getElementById("knote").innerHTML=MODE_NOTE[m];
+  closeSheet(); stat();
+}
+document.getElementById("kmodes").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(b) setMode(b.dataset.m);
+});
+
+function closeSheet(){
+  actId=-1; kSheet.classList.remove("open"); kRoot.classList.remove("sheet-open");
+  [].forEach.call(kRoot.querySelectorAll(".ann.sel"),function(x){x.classList.remove("sel");});
+}
+function resetGame(){
+  lbSaved=false;
+  AN.forEach(function(a){
+    a.done=false; a.gave=false; a.hint=false; a.wrong=[]; a.score=0; a.opts=null;
+    var el=annEl(a.id); if(el) el.classList.remove("done","gave");
+  });
+  closeSheet(); stat();
+}
+
+/* ---- panel jawaban ---- */
+function answerHTML(a){
+  var h="";
+  if(kMode==="belajar") h+='<p class="smsg">Kedudukannya: '+rchip(a.key)+'</p>';
+  else if(a.gave) h+='<p class="smsg">👀 Jawabannya: '+rchip(a.key)+'</p>';
+  else h+='<p class="smsg ok">✅ Benar! '+rchip(a.key)+'<span class="pts">+'+a.score+'</span></p>';
+  h+='<p class="swhy">'+fm(a.why)+'</p>';
+  h+='<div class="sfoot">'+(a.ref?'<button type="button" class="slink" id="sMat">📘 Lihat aturan di Materi</button>':'');
+  if(kMode==="tebak") h+='<button type="button" class="slink pri" id="sNext">'+(allDone()?'Selesai 🎉':'Soal berikutnya ▶')+'</button>';
+  h+='</div>';
+  if(kMode==="tebak" && allDone()){
+    h+='<p class="sfin">🎉 Semua lafaz sudah terjawab. Skor akhir: <b>'+totalScore()+'</b> dari '+(AN.length*10)+'.</p>';
+    if(!lbSaved && lbDb) h+='<div class="lbform"><input id="lbName" maxlength="20" autocomplete="off" placeholder="Tulis namamu" aria-label="Nama pemain"><button type="button" class="slink pri" id="lbSave">💾 Simpan skor</button></div><p class="lbmsg bad" id="lbErr"></p>';
+    h+='<p class="lbh">🏆 Papan Skor Top 10</p><div id="lbList">'+lbListHTML()+'</div>';
+  }
+  return h;
+}
+function showSheet(a){
+  actId=a.id;
+  [].forEach.call(kRoot.querySelectorAll(".ann.sel"),function(x){x.classList.remove("sel");});
+  annEl(a.id).classList.add("sel");
+  var h='<div class="sin"><div class="shd"><span class="sq">'+(kMode==="belajar"||answered(a)?'Lafaz ini':'Kedudukan lafaz ini apa?')+'</span><button type="button" class="sx" id="sX" aria-label="Tutup">✕</button></div>'+
+        '<div class="sar ar" dir="rtl" lang="ar">'+(HAR?a.text:a.text.replace(HRE,''))+'</div>';
+  if(kMode==="belajar"||answered(a)){
+    h+=answerHTML(a);
+  } else {
+    if(!a.opts) a.opts=makeOpts(a);
+    h+='<div class="opts">'+a.opts.map(function(k){
+      var w=a.wrong.indexOf(k)>-1;
+      return '<button type="button" class="opt'+(w?' bad':'')+'" data-k="'+k+'"'+(w?' disabled':'')+'>'+ROLES[k][0]+'</button>';
+    }).join('')+'</div>';
+    if(a.wrong.length) h+='<p class="smsg bad">❌ Belum tepat, coba pilihan lain.</p>';
+    if(a.hint) h+='<p class="shint">💡 Petunjuk: '+(ROLES[a.key][2]?'jawabannya ada di bagian <b>'+secTitle(ROLES[a.key][2])+'</b> pada tab Materi.':(ROLES[a.key][3]||'perhatikan bentuk lafaz ini.'))+'</p>';
+    h+='<div class="sfoot">'+(a.hint?'':'<button type="button" class="slink" id="sHint">💡 Petunjuk</button>')+
+       (a.wrong.length>=2?'<button type="button" class="slink" id="sGive">👀 Lihat jawaban</button>':'')+'</div>';
+  }
+  h+='</div>';
+  kSheet.innerHTML=h; kSheet.classList.add("open"); kRoot.classList.add("sheet-open");
+  requestAnimationFrame(function(){
+    var el=annEl(a.id); if(!el) return;
+    var r=el.getBoundingClientRect(), sr=kSheet.getBoundingClientRect();
+    if(r.bottom>sr.top-14 || r.top<80){
+      window.scrollBy({top:(r.top+r.height/2)-(sr.top/2),behavior:"smooth"});
+    }
+  });
+}
+function choose(a,k){
+  if(k===a.key){
+    var base=Math.max(0,10-5*a.wrong.length);
+    if(a.hint) base=Math.floor(base/2);
+    a.done=true; a.score=base;
+    annEl(a.id).classList.add("done");
+    stat(); showSheet(a);
+  } else {
+    a.wrong.push(k); showSheet(a);
+    var s=kSheet.querySelector(".sin"); s.classList.add("shake");
+    setTimeout(function(){ s.classList.remove("shake"); },400);
+  }
+}
+function nextUnanswered(from){
+  for(var i=1;i<=AN.length;i++){ var a=AN[(from+i)%AN.length]; if(!answered(a)) return a; }
+  return null;
+}
+function toMateri(ref){
+  var p=ref.split(":"), no=p[0], rn=p[1], idx=-1, i;
+  for(i=0;i<S.length;i++){ if(S[i].no===no){ idx=i; break; } }
+  kScroll=window.scrollY;
+  closeSheet();
+  setView("materi");
+  document.body.classList.add("from-kitab");
+  if(idx<0) return;
+  go(idx+1);
+  var rules=pages[idx+1].querySelectorAll(".rule");
+  var n=rn ? parseInt(rn,10)-1+(S[idx].lead?1:0) : 0;
+  var el=rules[n];
+  if(el){
+    setTimeout(function(){
+      el.scrollIntoView({block:"center"});
+      el.classList.add("flash");
+      setTimeout(function(){ el.classList.remove("flash"); },2300);
+    },60);
+  }
+}
+
+kBox.addEventListener("click",function(e){
+  var s=e.target.closest(".ann");
+  if(!s || kMode==="baca") return;
+  showSheet(AN[parseInt(s.dataset.a,10)]);
+});
+kSheet.addEventListener("click",function(e){
+  var t=e.target.closest("button"); if(!t) return;
+  if(t.id==="sX"){ closeSheet(); return; }
+  if(t.id==="lbSave"){ lbSave(); return; }
+  var a=AN[actId]; if(!a) return;
+  if(false){}
+  else if(t.classList.contains("opt")) choose(a,t.dataset.k);
+  else if(t.id==="sHint"){ a.hint=true; showSheet(a); }
+  else if(t.id==="sGive"){ a.gave=true; a.score=0; annEl(a.id).classList.add("gave"); stat(); showSheet(a); }
+  else if(t.id==="sMat") toMateri(a.ref);
+  else if(t.id==="sNext"){
+    var n=nextUnanswered(a.id);
+    if(n){ var el=annEl(n.id); el.scrollIntoView({block:"center",behavior:"smooth"}); showSheet(n); }
+    else closeSheet();
+  }
+});
+document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeSheet(); });
+document.getElementById("backK").addEventListener("click",function(){
+  setView("kitab"); window.scrollTo(0,kScroll);
+});
+/* ===== Papan skor online (Top 10) ===== */
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+function lbListHTML(){
+  if(lbErr==="off") return '<p class="lbmsg">Papan skor online hanya aktif di halaman yang sudah diterbitkan.</p>';
+  if(lbErr==="err") return '<p class="lbmsg bad">Papan skor belum bisa dimuat. Coba buka ulang halaman.</p>';
+  if(lbRows===null) return '<p class="lbmsg">Memuat papan skor…</p>';
+  if(!lbRows.length) return '<p class="lbmsg">Belum ada skor. Jadilah yang pertama!</p>';
+  return '<ol class="lbl">'+lbRows.map(function(r,i){
+    var d=new Date(r.at||0), tg=d.getDate()+"/"+(d.getMonth()+1)+"/"+d.getFullYear();
+    return '<li'+(r.id===lbMine?' class="me"':'')+'><span class="rk">'+(i<3?["🥇","🥈","🥉"][i]:(i+1))+'</span><span class="nm">'+esc(r.name||"-")+'<small>'+esc(tg)+'</small></span><span class="sc">'+esc(Number(r.score)||0)+'</span></li>';
+  }).join('')+'</ol>';
+}
+function lbRefresh(){ var el=document.getElementById("lbList"); if(el) el.innerHTML=lbListHTML(); }
+function showBoard(){
+  closeSheet();
+  kSheet.innerHTML='<div class="sin"><div class="shd"><span class="sq">🏆 Papan Skor Top 10</span><button type="button" class="sx" id="sX" aria-label="Tutup">✕</button></div><div id="lbList">'+lbListHTML()+'</div></div>';
+  kSheet.classList.add("open"); kRoot.classList.add("sheet-open");
+}
+function lbSave(){
+  var inp=document.getElementById("lbName"), er=document.getElementById("lbErr"), btn=document.getElementById("lbSave");
+  var nm=(inp.value||"").replace(/\s+/g," ").trim().slice(0,20);
+  if(!nm){ er.textContent="Tulis namamu dulu."; inp.focus(); return; }
+  btn.disabled=true; er.textContent="";
+  var id=Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  Promise.resolve().then(function(){
+    return lbDb.doc("scores/"+id).set({name:nm,score:totalScore(),total:AN.length*10,at:Date.now()});
+  }).then(function(){
+    lbSaved=true; lbMine=id; if(AN[actId]) showSheet(AN[actId]);
+  }).catch(function(){
+    btn.disabled=false; er.textContent="Gagal menyimpan. Mungkin akunmu belum diberi akses untuk menyimpan.";
+  });
+}
+var lbDb=null, lbRows=null, lbErr="", lbSaved=false, lbMine="";
+kSheet.addEventListener("keydown",function(e){ if(e.key==="Enter" && e.target.id==="lbName") lbSave(); });
+(function(){
+  var api=window.claude;
+  if(!api || !api.use){ lbErr="off"; return; }
+  var tm=setTimeout(function(){ if(lbRows===null){ lbErr="err"; lbRefresh(); } },10000);
+  api.use("db").then(function(db){
+    if(!db){ clearTimeout(tm); lbErr="off"; lbRefresh(); return; }
+    lbDb=db;
+    db.collection("scores").orderBy("score","desc").limit(10).onSnapshot(function(s){
+      clearTimeout(tm); lbErr="";
+      lbRows=s.docs.map(function(d){ var x=d.data(); return {id:d.id,name:x.name,score:x.score,at:x.at}; })
+        .sort(function(a,b){ return (b.score-a.score)||((a.at||0)-(b.at||0)); });
+      lbRefresh();
+    },function(){ clearTimeout(tm); lbErr="err"; lbRefresh(); });
+  }).catch(function(){ clearTimeout(tm); lbErr="off"; lbRefresh(); });
+})();
+
+
+/* ===== Latihan baca bersuara =====
+   Alur: murid menekan 🎤 -> merekam -> Selesai -> rekaman + kunci harakat dikirim
+   ke window.TAQTI_EVAL (diisi di Google AI Studio dengan panggilan Gemini).
+   window.TAQTI_EVAL = async function(req){ ... return {errors:[{id, heard, note}]}; }
+   req = {mimeType, audioBase64, prompt, paragraphs:[{no,text}], chunks:[{id,text}]}
+   - id   : nomor potongan (sama dengan data-a di halaman)
+   - heard: bacaan murid yang terdengar (boleh berharakat)
+   - type : "akhir" | "tengah" | "terlewat"
+   - count: jumlah harakat yang salah dalam potongan itu (default 1)
+   - note : keterangan singkat                                              */
+var GEMINI_PROMPT=
+ "Kamu penguji bacaan kitab kuning. Audio berisi seorang murid membaca teks Arab gundul dari kitab Fathul Qarib. "+
+ "Bandingkan bacaannya dengan kunci berharakat pada daftar potongan (chunks) berikut. "+
+ "Perhatikan terutama harakat akhir (i'rab) dan harakat di tengah kata. "+
+ "Aturan: (1) Saat murid berhenti (waqaf), harakat akhir dibaca sukun dan tanwin fathah dibaca alif; itu BENAR, jangan dihitung salah. "+
+ "(2) Potongan yang tidak dibaca sama sekali laporkan dengan note \"terlewat\". "+
+ "(3) Jika ragu, JANGAN laporkan sebagai salah. "+
+ "Untuk tiap potongan yang salah, hitung berapa harakat yang tidak sesuai kunci (count) dan jenisnya (type): \"akhir\" bila yang salah hanya harakat akhir/i'rab, \"tengah\" bila ada harakat di tengah kata yang salah, \"terlewat\" bila potongan tidak dibaca (count = jumlah kata yang terlewat). "+
+ "Jawab HANYA JSON: {\"errors\":[{\"id\":nomor,\"heard\":\"bacaan yang terdengar\",\"type\":\"akhir|tengah|terlewat\",\"count\":angka,\"note\":\"keterangan singkat bahasa Indonesia\"}]}. "+
+ "Kalau semua benar: {\"errors\":[]}.";
+window.TAQTI_PROMPT=GEMINI_PROMPT;
+(function(){
+  if(window.claude){ document.getElementById("krec").classList.add("off"); }
+  var sel=document.getElementById("krPar"), mic=document.getElementById("krMic"), st=document.getElementById("krSt"),
+      out=document.getElementById("krOut"), rst=document.getElementById("krRst"), pars=kBox.children, rec=null, parts=[], stream=null, harBefore=false;
+  sel.innerHTML='<option value="all">Semua paragraf</option>'+[].map.call(pars,function(p,i){return '<option value="'+i+'">Paragraf '+i+'</option>';}).join('');
+  function say(t,bad){ st.textContent=t; st.classList.toggle("bad",!!bad); }
+  function picked(){ return sel.value==="all"?[].slice.call(pars):[pars[+sel.value]]; }
+  function clearMarks(){ [].forEach.call(kBox.querySelectorAll(".ann.rd-bad"),function(e){e.classList.remove("rd-bad");}); out.textContent=""; rst.hidden=true; }
+  function plain(el){ var t=""; var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n; while((n=w.nextNode())) t+=(n._o!==undefined?n._o:n.data); return t; }
+  function toB64(blob){ return new Promise(function(ok,no){ var r=new FileReader(); r.onload=function(){ ok(String(r.result).split(",")[1]); }; r.onerror=no; r.readAsDataURL(blob); }); }
+  function setHar(v){ if(HAR!==v){ HAR=v; applyHar(); } }
+  async function finish(blob){
+    mic.disabled=true; say("Menilai bacaan…");
+    var ps=picked(), ids={};
+    var req={mimeType:blob.type||"audio/webm", audioBase64:await toB64(blob), prompt:GEMINI_PROMPT,
+      paragraphs:ps.map(function(p){ return {no:[].indexOf.call(pars,p), text:plain(p).replace(/\s+/g," ").trim()}; }),
+      chunks:[]};
+    ps.forEach(function(p){ [].forEach.call(p.querySelectorAll(".ann"),function(e){ var id=+e.dataset.a; if(!ids[id]){ ids[id]=1; req.chunks.push({id:id,text:AN[id].text}); } }); });
+    if(typeof window.TAQTI_EVAL!=="function"){ mic.disabled=false; say("Rekaman selesai, tapi penilai (Gemini) belum disambungkan. Isi window.TAQTI_EVAL di Google AI Studio.",true); return; }
+    var res;
+    try{ res=await window.TAQTI_EVAL(req); }catch(e){ mic.disabled=false; say("Penilaian gagal: "+(e&&e.message?e.message:"coba lagi."),true); return; }
+    mic.disabled=false; show((res&&res.errors)||[], req.chunks.length);
+  }
+  function show(errs,total){
+    clearMarks(); setHar(harBefore);
+    errs=errs.filter(function(e){ return AN[e.id]; });
+    var box=document.createDocumentFragment(), h=document.createElement("p"); h.className="sum";
+    var nHar=0, nAkhir=0, nTengah=0, nLewat=0;
+    errs.forEach(function(e){ var c=Math.max(1,parseInt(e.count,10)||1); e._c=c;
+      if(e.type==="terlewat") nLewat++; else { nHar+=c; if(e.type==="tengah") nTengah++; else nAkhir++; } });
+    var benar=total-errs.length, nilai=total?Math.round(benar/total*100):0;
+    var chips=document.createElement("div"); chips.className="rstat";
+    [["✅ Benar",benar+" / "+total],["❌ Potongan salah",errs.length],["🔤 Harakat salah",nHar],["⏭ Terlewat",nLewat],["⭐ Nilai",nilai]].forEach(function(x){
+      var c=document.createElement("span"); c.className="rs"; c.textContent=x[0]+" "; var b=document.createElement("b"); b.textContent=x[1]; c.appendChild(b); chips.appendChild(c); });
+    box.appendChild(chips);
+    h.textContent=errs.length?("Salah di "+errs.length+" potongan: "+nAkhir+" salah harakat akhir, "+nTengah+" salah harakat tengah, "+nLewat+" terlewat."):("Bagus! Semua "+total+" potongan terbaca sesuai harakat.");
+    box.appendChild(h);
+    if(errs.length){
+      var ol=document.createElement("ol");
+      errs.forEach(function(e){
+        annEl(e.id).classList.add("rd-bad");
+        var li=document.createElement("li"), ok=document.createElement("div"), hd=document.createElement("div"), nt=document.createElement("small");
+        ok.className="ok"; ok.dir="rtl"; ok.textContent="✔ "+AN[e.id].text;
+        hd.className="hd"; hd.dir="rtl"; hd.textContent=e.heard?("✘ "+e.heard):"";
+        var tp=e.type==="terlewat"?"terlewat":(e._c+" harakat salah"+(e.type==="tengah"?" · di tengah kata":" · harakat akhir"));
+        nt.textContent=tp+(e.note?" — "+e.note:"");
+        li.appendChild(ok); if(e.heard) li.appendChild(hd); li.appendChild(nt); ol.appendChild(li);
+      });
+      box.appendChild(ol);
+    }
+    out.appendChild(box); rst.hidden=false;
+    say(errs.length?"Lafaz yang salah ditandai merah di teks. Bacaan benarnya ada di daftar.":"Tekan 🎤 untuk mencoba paragraf lain.");
+  }
+  mic.addEventListener("click",async function(){
+    if(rec && rec.state==="recording"){ rec.stop(); return; }
+    clearMarks();
+    if(!navigator.mediaDevices || !window.MediaRecorder){ say("Perekam suara tidak didukung di peramban ini.",true); return; }
+    try{ stream=await navigator.mediaDevices.getUserMedia({audio:true}); }
+    catch(e){ say("Mikrofon tidak bisa dipakai di sini. Izinkan mikrofon, atau jalankan halaman ini di Google AI Studio.",true); return; }
+    parts=[]; rec=new MediaRecorder(stream);
+    rec.ondataavailable=function(e){ if(e.data && e.data.size) parts.push(e.data); };
+    rec.onstop=function(){ stream.getTracks().forEach(function(t){t.stop();}); mic.classList.remove("rec"); mic.textContent="🎤 Mulai baca"; finish(new Blob(parts,{type:rec.mimeType||"audio/webm"})); };
+    harBefore=HAR; setHar(false);
+    rec.start(); mic.classList.add("rec"); mic.textContent="Selesai";
+    var pp=picked()[0]; if(pp) pp.scrollIntoView({block:"start",behavior:"smooth"});
+    say("Merekam… baca teks gundulnya, lalu tekan Selesai.");
+  });
+  rst.addEventListener("click",function(){ clearMarks(); say("Pilih paragraf, tekan 🎤, baca keras-keras, lalu tekan Selesai."); });
+  sel.addEventListener("change",clearMarks);
+})();
+setMode("baca");
+
+
+var tabBtns=document.querySelectorAll("#tabs button");
+function setView(v){
+  document.body.classList.remove("from-kitab");
+  document.body.classList.toggle("view-kitab",v==="kitab");
+  tabBtns.forEach(function(b){b.classList.toggle("on",b.dataset.v===v);});
+  window.scrollTo(0,0);
+  try{ history.replaceState(null,"",v==="kitab"?"#kitab":"#h"+cur); }catch(e){}
+}
+tabBtns.forEach(function(b){ b.addEventListener("click",function(){ setView(b.dataset.v); }); });
+if(initHash==="#kitab") setView("kitab");
+</script>
+</body>
+</html>
